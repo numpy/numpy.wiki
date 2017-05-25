@@ -75,26 +75,35 @@ Much younger than the MinGW project, and under rapid development.
 See [Intel C compilers](http://software.intel.com/en-us/c-compilers). Seem to
 be somewhere upward of $1000 for Windows C compiler.
 
-The [Intel developer license
-agreement](http://software.intel.com/sites/default/files/managed/95/23/Intel_SW_Dev_Products__EULA.pdf)
-says:
+See the [Intel developer license
+page](https://software.intel.com/en-us/articles/end-user-license-agreement).
 
-> D. DISTRIBUTION: Distribution of the Redistributables is also subject to the
-> following limitations:
+The license that appears to apply to the Intel run-times, linked statically or
+dynamically, is the [Intel EULA for software development
+products](https://software.intel.com/en-us/license/eula-for-intel-software-development-products). See [this discussion](https://software.intel.com/en-us/forums/intel-visual-fortran-compiler-for-windows/topic/626497) for more detail.
 
-> [clauses i through iii omitted]
+Relevant clauses for us are:
 
-> (iv) shall use a license agreement that prohibits disassembly and reverse
-> engineering of the Redistributables,
+> 4. Distribution of the Redistributables is also subject to the following
+>    limitations: [...] (d) will provide the Redistributables subject to a
+>    license agreement that prohibits disassembly and reverse engineering of
+>    the Redistributables except in cases when you provide Your Product
+>    subject to an open source license that is not an Excluded License, for
+>    example, the BSD license, or the MIT license, (e) will indemnify, hold
+>    harmless, and defend Intel and its suppliers from and against any claims
+>    or lawsuits, including attorney's fees, that arise or result from Your
+>    modifications, derivative works or Your distribution of Your Product.
 
-> (v) shall indemnify, hold harmless, and defend Intel and its suppliers from
-> and against any claims or lawsuits, including attorney's fees, that arise or
-> result from your distribution of any product.
+"Redistributables" does cover run-time DLLs, and probably also applies to
+statically linked object code - see
+[discussion](https://software.intel.com/en-us/forums/intel-visual-fortran-compiler-for-windows/topic/626497).
 
-"Redistributables" does appear to cover run-time DLLs, it wasn't immediately
-clear to me (MB) whether it referred to statically linked object code.
+With this license, distributing our binaries under a BSD license, we don't
+have to add the disassembly clause to the license agreement, but we do have to
+pay Intel's legal fees if someone sues Intel because of a problem in Numpy /
+Scipy.
 
-See below for discussion of Intel Fortran compiler.
+Also see below for discussion of Intel Fortran compiler.
 
 ## BLAS / LAPACK libraries
 
@@ -107,20 +116,20 @@ The options for a 64-bit Fortran compiler on Windows are:
 * [Cygwin gfortran](http://cygwin.com/cygwin/packages/x86_64/gcc-fortran)
 * MinGW-w64 gfortran
 * [Intel Fortran](http://software.intel.com/en-us/fortran-compilers).  "From
-  $849".  This Intel document on
-  [redistribution](http://software.intel.com/sites/default/files/m/d/4/1/d/8/11x_Redistribution_FAQ_Windows.pdf)
-  appears to say that binaries built with Intel Fortran have no extra license
-  restrictions unless they link to any of: the IMSL numerical library; the MKL;
-  the Intel Performance Primitives; or the Intel Threading Building Blocks.
-  For any of these libraries, terms similar to the MKL license apply - users
-  must agree not to reverse engineer the libraries, and you must agree to pay
-  for Intel's lawyers if Intel gets sued.
+  $849".  From [this forum
+  discussion](https://software.intel.com/en-us/forums/intel-visual-fortran-compiler-for-windows/topic/626497),
+  even libraries that are statically linked to the Intel Fortran runtime are
+  covered by the same end-user license, and specifically, the developer
+  distributing the binaries is liable for Intel's legal fees if Intel gets
+  sued as a result of using the binary (see above).
 * [Portland Group Visual Fortran](http://www.pgroup.com/products/pvf.htm).
   [Free license offer](https://www.pgroup.com/purchase/freepvf.php) for US and
-  German academics until June 30th 2014. License for run-time files is
-  [similar to MKL license](http://www.pgroup.com/doc/LICENSE.txt) making it
-  very unattractive for open source development.  Standard cost appears to be
-  $140 for a single seat Academic license.
+  German academics until June 30th 2014. The [license for run-time
+  files](http://www.pgroup.com/doc/LICENSE.txt) forces us to add a clause to
+  our license forbidding disassembly of their run-times, and makes us liable
+  for their legal fees if they are sued, making it very unattractive for open
+  source development.  Standard cost appears to be $140 for a single seat
+  Academic license.
 * [Absoft](http://www.fortran.com/products-page) (from $289 academic, $697
   commercial).
 * gfortran from [Fortran tools for
@@ -131,7 +140,10 @@ The options for a 64-bit Fortran compiler on Windows are:
 * [Simply Fortran](http://packages.simplyfortran.com) - GNU Fortran with an
   IDE and package manager.  It is free to download, but will disable some of
   the features of the IDE [after 30 days](http://simplyfortran.com/download)
-  unless you register. Registration costs $99.
+  unless you register. Registration costs $99.  I (MB) emailed the
+  support email on April 7 2016 to ask if SimplyFortran was able to link with
+  the MSVC 2015 runtime (the MSVC version used to build Python 3.5), but have
+  not yet had a reply.
 * (At some point) [PGI LLVM Fortran
   compiler](https://www.llnl.gov/news/nnsa-national-labs-team-nvidia-develop-open-source-fortran-compiler-technology).
   Announced in November 2015, this "multi-year" project is expected to appear
@@ -339,7 +351,7 @@ So:
 
 ### Julia
 
-See [building juilia on Windows](https://github.com/JuliaLang/julia/blob/master/README.windows.md)
+See [building Julia on Windows](https://github.com/JuliaLang/julia/blob/master/README.windows.md)
 
 Julia uses [MinGW-builds](https://sourceforge.net/projects/mingwbuilds) -
 binary builds of dual 32- / 64-bit MinGW compilers.
