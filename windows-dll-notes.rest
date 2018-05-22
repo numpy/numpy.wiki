@@ -408,7 +408,7 @@ call, like this::
     hDLL = LoadLibraryEx(extension_path, NULL,
                          LOAD_WITH_ALTERED_SEARCH_PATH);
 
-See: http://hg.python.org/cpython/file/3a1db0d2747e/Python/dynload_win.c#l195
+See:https://github.com/python/cpython/blob/master/Python/dynload_win.c#L221
 
 ``LOAD_WITH_ALTERED_SEARCH_PATH`` causes Windows to look for DLLs first in the
 directory containing the extension (directory containing ``extension_path``)
