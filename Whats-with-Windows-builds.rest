@@ -2,6 +2,10 @@
 What's up with numpy and Windows?
 #################################
 
+
+Note: this page has only historical relevance, you can now pip-install for windows
+==================================================================================
+
 If you're on Linux, you are probably used to your package manager.  You want
 the basic scipy packages, so you do something like::
 
