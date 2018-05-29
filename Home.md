@@ -1,5 +1,9 @@
 Welcome to the numpy wiki!
 
+# Numpy Overview
+
+* [[NumPy Roadmap]]
+
 # General build issues
 
 * [[BLAS desiderata]]
