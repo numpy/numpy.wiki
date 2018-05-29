@@ -2,7 +2,7 @@
 
 This document lives at https://github.com/numpy/numpy/wiki/NumPy-Roadmap
 It was created at the NumPy sprint held at BIDS, 24 May 2018.
-Present during discussion: Charles Harris, Stephan Hoyer, Matti Picus, Jarrod Millman, Stéfan van der Walt
+Present during discussion: Charles Harris, Stephan Hoyer, Matti Picus, Jarrod Millman, Stéfan van der Walt, Nathaniel J Smith, Matthew Rocklin
 
 ## Links
 
