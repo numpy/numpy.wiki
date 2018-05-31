@@ -1,8 +1,9 @@
 Welcome to the numpy wiki!
 
-# Numpy Neps
+# Numpy Core
 
 * [NEPS](http://www.numpy.org/neps/)
+* [[NumPy Roadmap]]
 
 # General build issues
 
