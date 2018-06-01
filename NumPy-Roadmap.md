@@ -48,7 +48,7 @@ We may not be able to change any of these Right Now.
 ## Infrastructure / ecosystem
 
 - [multibuild](https://github.com/matthew-brett/multibuild) wheel builder (Linux/OSX/Windows)
-- Airspeed Speed Velocity for benchmarks or codespeed (speed.python.org)
+- Airspeed Speed Velocity for benchmarks (https://pv.github.io/numpy-bench/) or codespeed (speed.python.org)
 - Maintain the websites scipy.org, numpy.org
 - numpydoc
 - pytest
