@@ -30,13 +30,14 @@ Present during discussion: Charles Harris, Stephan Hoyer, Matti Picus, Jarrod Mi
   - allow interop with dask, pytorch, cupy, xarray 
   - see Matthew Rocklin's [draft blog post]( http://matthewrocklin.com/blog/work/2018/05/22/beyond-numpy) and Stephan Hoyer's [response](https://gist.github.com/shoyer/bf6d2c7d271f05e08ca5f77d729a8917)
   - also see the [NEP](https://github.com/numpy/numpy/pull/11189) that grew out of this
-- Random number generation refactor ([Robert's notes](https://gist.github.com/stefanv/8ab156ccf1a8d2355d96f131d3b079d6))
+- Random number generation refactor ([Robert's notes](https://gist.github.com/stefanv/8ab156ccf1a8d2355d96f131d3b079d6)) and allow backend switching
 - [Typing stubs for mypy](https://github.com/numpy/numpy-stubs)
     - Basic support in NumPy
     - Standard way to write/check annotations for N-dimensional arrays in Python (this will need a PEP)
 - **Internal refactorings** of almost-external things like MaskedArray, f2py, numpy.distutils, financial
 - How to handle the **Matrix class**; we want to avoid new usage, reduce external dependency
 - Better **configuration reporting** (use it when reporting bugs)
+- Allow switching numpy.linalg backends
 
 ### Lessons learned / painful deprecations
 
