@@ -73,6 +73,7 @@ We may not be able to change any of these Right Now.
     - Overlapping functionality with SciPy:
         - linear algebra
         - FFT
+        - Windowing functions for ffts.
         - where is the cutoff? Simple things that everyone needs should be in NumPy, specialized and complicated functions in SciPy. How do we decide which is which?
     - Infrastructrure for data science packages (distutils, f2py, testing)
 - Higher level APIs for N-dimensional arrays
