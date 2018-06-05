@@ -4,7 +4,7 @@ This document lives at https://github.com/numpy/numpy/wiki/NumPy-Roadmap
 It was created at the NumPy sprint held at BIDS, 24 May 2018.
 Present during discussion: Charles Harris, Stephan Hoyer, Matti Picus, Jarrod Millman, Stéfan van der Walt, Nathaniel J Smith, Matthew Rocklin
 
-Since then it has been added to by various authors.
+Since then it has been added to by various authors. There was a [discussion](http://numpy-discussion.10968.n7.nabble.com/A-roadmap-for-NumPy-longer-term-planning-td45613.html) on the mailing list. We will revisit this at the upcoming [SciPy](https://scipy2018.scipy.org) conference at a BOF meeting.
 
 ## Links
 
