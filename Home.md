@@ -7,7 +7,7 @@ Welcome to the numpy wiki!
 
 # Speed
 
-* [[dot vs a matmul ufunc|Dot vs Matmul]]
+* [[np.dot vs np.einsum vs a matmul ufunc|Dot vs Matmul vs Einsum]]
 
 # General build issues
 
