@@ -5,10 +5,6 @@ Welcome to the numpy wiki!
 * [NEPS](http://www.numpy.org/neps/)
 * [[NumPy Roadmap]]
 
-# Speed
-
-* [[np.dot vs np.einsum vs a matmul ufunc|Dot vs Matmul vs Einsum]]
-
 # General build issues
 
 * [[BLAS desiderata]]
