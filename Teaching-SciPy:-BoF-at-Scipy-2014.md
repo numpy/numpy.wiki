@@ -23,11 +23,11 @@ Hopefully this will lead to greater standardization of how we presetn and teach 
 ### Pre-existing Tutorial material
 
 * Software Carpentry
-* http://kitchingroup.cheme.cmu.edu/pycse
-* http://training.enthought.com
+* https://kitchingroup.cheme.cmu.edu/pycse
+* https://training.enthought.com
 * http://datacarpentry.org (Geared towards novices, currently in R, domain tailored, hub concept)
-* http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/tree/master/
-* http://nbviewer.ipython.org/gist/rpmuller/5920182
+* https://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/tree/master/
+* https://nbviewer.ipython.org/gist/rpmuller/5920182
 * MOOCs
 
 ### Py3?
@@ -43,18 +43,18 @@ Consider that Python 3.4 now includes both Pip and venv, making it packaging sel
 The iPython Notebook is great, but is it the only tool that we should use? I find more traditions slide-based presentations can be useful -- particularly Sphinx+Hieroglyph: slides and nice HTML pages from the same source. What other tools are out there?
 
 * Consider new IPython widget framework being introduced at this conference.
-* [Trinket.io](http://trinket.io/)
-* [Interactive Python](http://interactivepython.org/)
+* [Trinket.io](https://trinket.io/)
+* [Interactive Python](https://interactivepython.org/)
 * [Wakari.io](https://www.wakari.io/)
 * [Python Anywhere](https://www.pythonanywhere.com/)
 * [Skulpt](http://www.skulpt.org/)
-* [graphterm](http://code.mindmeldr.com/graphterm/)
-* [S5](http://meyerweb.com/eric/tools/s5/)
-* [Impress](http://bartaz.github.io/impress.js/)
-* [Reveal](http://lab.hakim.se/reveal-js/)
+* [graphterm](http://code.mindmeldr.com/graphterm/) (dead link)
+* [S5](https://meyerweb.com/eric/tools/s5/)
+* [Impress](http://bartaz.github.io/impress.js/) (dead link)
+* [Reveal](https://lab.hakim.se/reveal-js/)
 * [Deck](http://imakewebthings.com/deck.js/)
 * Good old PDF along with:
-  * [Slideshare](http://www.slideshare.net/)
+  * [Slideshare](https://www.slideshare.net/)
   * [Speakerdeck](https://speakerdeck.com/)
 * Videocasting (plus YouTube?)
 
@@ -81,8 +81,8 @@ The iPython Notebook is great, but is it the only tool that we should use? I fin
 * Docker
 * VMWare
 * Xen
-* http://cloud.sagemath.org
-* http://chocolatey.org
+* https://cloud.sagemath.org
+* https://chocolatey.org
 
 ### Development tools:
 
@@ -148,7 +148,7 @@ Do we introduce those concepts early in the game? Consider them advanced?
 
 * Does loading real world data complicate examples? Does Pandas help.
 
-* Problems are different in academia and industry. Academia is more concept oriented. In industry, audiences require marketing (shiny objects, flashy delivery). http://blog.trinket.io/visual-examples/
+* Problems are different in academia and industry. Academia is more concept oriented. In industry, audiences require marketing (shiny objects, flashy delivery). https://blog.trinket.io/visual-examples/
 
 * Similarities to teaching statistics. That domain has compiled data sets that pose interesting problems for pedagogical purposes, data with narratives, data paired with numerical techniques.
 
