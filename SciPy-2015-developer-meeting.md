@@ -10,7 +10,7 @@ Shared notes: https://docs.google.com/document/d/1IJcYdsHtk8MVAM4AZqFDBSf_nVG-mr
 
 Who: If you are reading this and interested in any of the topics below, then you're invited!
 
-We also did a [preparatory call](http://mail.scipy.org/pipermail/numpy-discussion/2015-June/073111.html) on July 2 at 20:00 UTC. Here's the [preparatory call agenda/notes](https://docs.google.com/document/d/11KC2p3cCsbDVjLcQSCehUiWGyWDNCyOunKfrO7Q7m3E/edit#heading=h.n8764473cnig)
+We also did a [preparatory call](https://mail.scipy.org/pipermail/numpy-discussion/2015-June/073111.html) on July 2 at 20:00 UTC. Here's the [preparatory call agenda/notes](https://docs.google.com/document/d/11KC2p3cCsbDVjLcQSCehUiWGyWDNCyOunKfrO7Q7m3E/edit#heading=h.n8764473cnig)
 
 There will also be two followup events for those at SciPy:
 * NumPy BoF (Thursday, 5:30pm, Room 203): thinking we'll use this to summarize the outcomes from the meeting for the broader community, and get feedback ditto?
@@ -28,7 +28,7 @@ Notes towards agenda (please add to this!):
 
 * Big picture / organization / project-level goals stuff:
   * How do we make decisions? (about APIs, commit bits, resources, ...) Are we happy with our strategies for managing disagreements? ("governance")
-    * Resources: [some background reading that it would be great if everyone could do to come prepared](http://mail.scipy.org/pipermail/numpy-discussion/2015-July/073140.html)
+    * Resources: [some background reading that it would be great if everyone could do to come prepared](https://mail.scipy.org/pipermail/numpy-discussion/2015-July/073140.html)
     * People:
       * Brian Granger would be good to talk to, and will be at the conference, but doesn't get in until Tue evening. So those of us who are staying for the conference should perhaps try to arrange a meeting with him during the week?
       * anyone else?
@@ -61,7 +61,7 @@ Notes towards agenda (please add to this!):
   * Possibilities for making vectorized indexing less confusing (e.g. the idea of an `.oindex` attribute)
   * Future of the Matrix class. Have an official position on the future of the Matrix class.
   * Ditto for masked Arrays. (Chuck says: _Masked arrays are an important part of the scipy stack and we should modernize them and make them more maintainable. I like the idea that masked arrays should be a container class, which probably means that either the current inheritance from ndarray needs to be hidden, or possibly a new implementation needs to be done. This also ties into the numpy_ufunc discussion._)
-  * Do we have any plan on what to do with the overlap between `numpy.linalg` and `scipy.linalg`? (NB: [libflame](http://www.cs.utexas.edu/~flame/web/libFLAME.html) provides a complete LAPACK implementation with no C, and we can probably track down the [main author](http://www.cs.utexas.edu/~field/) at the conference if we want.)
+  * Do we have any plan on what to do with the overlap between `numpy.linalg` and `scipy.linalg`? (NB: [libflame](https://www.cs.utexas.edu/~flame/web/libFLAME.html) provides a complete LAPACK implementation with no C, and we can probably track down the [main author](https://www.cs.utexas.edu/~field/) at the conference if we want.)
   * Same question for the overlap between `numpy.fft` and `scipy.fftpack`.
   * Can/should we make numpy less aggressive about creating object arrays? (#5303, #5353)
   * Adding benchmarks (using `asv` probably, similar to `scipy/benchmarks`).
