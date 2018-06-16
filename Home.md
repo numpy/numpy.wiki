@@ -2,7 +2,7 @@ Welcome to the numpy wiki!
 
 # Numpy Core
 
-* [NEPS](http://www.numpy.org/neps/)
+* [NEPS](https://www.numpy.org/neps/)
 * [[NumPy Roadmap]]
 
 # General build issues
