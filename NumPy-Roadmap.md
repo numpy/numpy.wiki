@@ -30,7 +30,7 @@ Since then it has been added to by various authors. There was a [discussion](htt
 - Extensible dtypes
 - Overloads for duck arrays ([Stephan / Nathaniel's notes](https://docs.google.com/document/d/10mmyZ2-9GDm4W_5xJIMnbSzxFrD55lJkNsH8F7UB_Fs/edit?usp=sharing))
   - allow interop with dask, pytorch, cupy, xarray 
-  - see Matthew Rocklin's [draft blog post]( http://matthewrocklin.com/blog/work/2018/05/22/beyond-numpy) and Stephan Hoyer's [response](https://gist.github.com/shoyer/bf6d2c7d271f05e08ca5f77d729a8917)
+  - see Matthew Rocklin's [draft blog post](https://matthewrocklin.com/blog/work/2018/05/22/beyond-numpy) (dead link) and Stephan Hoyer's [response](https://gist.github.com/shoyer/bf6d2c7d271f05e08ca5f77d729a8917)
   - also see the [NEP](https://github.com/numpy/numpy/pull/11189) that grew out of this
 - Random number generation refactor ([Robert's notes](https://gist.github.com/stefanv/8ab156ccf1a8d2355d96f131d3b079d6)) and allow backend switching
 - [Typing stubs for mypy](https://github.com/numpy/numpy-stubs)
