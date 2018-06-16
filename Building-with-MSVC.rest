@@ -18,7 +18,7 @@ Python 2.7 needs Microsoft Visual Studio 2008 giving MSVC++ version 9.0 (see
 `Python and MSVC`_).
 
 Fortunately Microsoft provides a specific download of MSVS 2008 for building
-Python extensions at http://aka.ms/vcpython27.  See `Steve Dower's distutils
+Python extensions at https://aka.ms/vcpython27.  See `Steve Dower's distutils
 post
 <https://mail.python.org/pipermail/distutils-sig/2014-September/024885.html>`_
 for details.
@@ -39,7 +39,7 @@ Python 3.3 and 3.4 need MSVS 2010 (MSVC++ version 10.0).
 Unfortunately there is no equivalent to the Python 2.7 installer for MSVS
 2008, so the installation is rather more complicated.
 
-Your best bet is to install the MSVC compilers via the Windows 7.1 SDK packages - see `these instructions <http://matthew-brett.github.io/pydagogue/python_msvc.html#pythons-3-3-and-3-4>`_.
+Your best bet is to install the MSVC compilers via the Windows 7.1 SDK packages - see `these instructions <https://matthew-brett.github.io/pydagogue/python_msvc.html#pythons-3-3-and-3-4>`_.
 
 **********
 Python 3.5
@@ -59,6 +59,6 @@ versions you may well run into clashes between the run-time libraries used by
 the different MSVS versions.
 
 .. _Python and MSVC:
-    http://matthew-brett.github.io/pydagogue/python_msvc.html
+    https://matthew-brett.github.io/pydagogue/python_msvc.html
 
 .. vim: ft=rst
