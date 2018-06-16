@@ -5,7 +5,7 @@ Windows versions
 Which versions are people using?
 
 See `Usage share of operating systems
-<http://en.wikipedia.org/wiki/Usage_share_of_operating_systems>`_
+<https://en.wikipedia.org/wiki/Usage_share_of_operating_systems>`_
 
 Here are some OS stats from web clients.  Figures are percent of all Windows
 versions.
@@ -35,7 +35,7 @@ Firefox crashes 20 Sept 2015  11.8 14.7  63.5  4.2   5.8   0.0
 =============== ============ ===== ===== ====  ===== ==== ====
 
 The game site Steam has a `hardware survey
-<http://store.steampowered.com/hwsurvey?platform=pc>`_ with these numbers for
+<https://store.steampowered.com/hwsurvey?platform=pc>`_ with these numbers for
 April 2014:
 
 =============== ===== ====  ===== ==== ====
@@ -100,12 +100,12 @@ See `analyze_crashes.py
 So we appear to be at about half of one percent non-SSE2 Windows machines for
 Firefox crashes.
 
-The `Steam hardware survey <http://store.steampowered.com/hwsurvey>`_ has
+The `Steam hardware survey <https://store.steampowered.com/hwsurvey>`_ has
 99.96% of Windows users with SSE2 in April 2014.  By December 2015 this figure
 was 99.99% with 99.93% having SSE3.
 
-.. _Netmarketshare: http://www.netmarketshare.com
-.. _w3 schools: http://www.w3schools.com/browsers/browsers_os.asp
+.. _Netmarketshare: https://www.netmarketshare.com
+.. _w3 schools: https://www.w3schools.com/browsers/browsers_os.asp
 .. _Statcounter: http://gs.statcounter.com
 .. _AT internet: http://www.atinternet.com/en/documents/apple-os-almost-one-3-visits-united-kingdom/
-.. _Wikimedia: http://stats.wikimedia.org/archive/squid_reports/2014-04/SquidReportOperatingSystems.htm
+.. _Wikimedia: https://stats.wikimedia.org/archive/squid_reports/2014-04/SquidReportOperatingSystems.htm
