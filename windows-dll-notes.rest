@@ -7,7 +7,7 @@ DLL loading
 ***********
 
 Loading a DLL can be *implicit* or *explicit* (see `DLL linking
-<http://msdn.microsoft.com/en-us/library/9yd93633.aspx>`_).
+<https://msdn.microsoft.com/en-us/library/9yd93633.aspx>`_).
 
 *Implicit* loading is also called *static* loading or *load-time* linking.  An
 executable (``.exe`` or other ``.dll``) has been compiled against the DLL, using
@@ -26,7 +26,7 @@ Thus, in the implicit case, Windows does the DLL loading based on the contents
 of the executable. In the explicit case, the executable does the loading.
 
 See `DLLs in Visual C++
-<http://msdn.microsoft.com/en-us/library/1ez7dh12.aspx>`_ for an overview.
+<https://msdn.microsoft.com/en-us/library/1ez7dh12.aspx>`_ for an overview.
 
 **********
 Which DLL?
@@ -36,7 +36,7 @@ DLLs are a problem for general windows builds because it can be tricky making
 sure your extension gets the right DLL.
 
 This problem is sometimes called `DLL hell
-<http://en.wikipedia.org/wiki/DLL_hell>`_
+<https://en.wikipedia.org/wiki/DLL_hell>`_
 
 Let's say your executable links implicitly to ``myuseful.dll``.  How does
 Windows know where to look for ``myuseful.dll``?
@@ -44,10 +44,10 @@ Windows know where to look for ``myuseful.dll``?
 By default, Windows uses the `dynamic link library search order`_.
 
 .. _dynamic link library search order:
-   http://msdn.microsoft.com/en-us/library/windows/desktop/ms682586%28v=vs.85%29.aspx
+   https://msdn.microsoft.com/en-us/library/windows/desktop/ms682586%28v=vs.85%29.aspx
 
 Here is the default `DLL search order for desktop applications
-<http://msdn.microsoft.com/en-us/library/ms682586.aspx#standard_search_order_for_desktop_applications>`_
+<https://msdn.microsoft.com/en-us/library/ms682586.aspx#standard_search_order_for_desktop_applications>`_
 on Windows XP SP2 and later.  The words in parentheses are abbreviations I'll
 use later in the document.
 
@@ -97,7 +97,7 @@ the document above):
   ``new_path`` into the search order before the System directory in the sequence
   above, and removes the current directory from the search path. See
   `SetDllDirectory API doc
-  <http://msdn.microsoft.com/en-us/library/windows/desktop/ms686203(v=vs.85).aspx>`_.
+  <https://msdn.microsoft.com/en-us/library/windows/desktop/ms686203(v=vs.85).aspx>`_.
   Note (from that page):
 
      The SetDllDirectory function affects all subsequent calls to the
@@ -111,7 +111,7 @@ the document above):
 
   Note also the comments on ``SetDllDirectory`` in the documentation for
   `LoadLibraryEx
-  <http://msdn.microsoft.com/en-us/library/windows/desktop/ms684179.aspx>`_
+  <https://msdn.microsoft.com/en-us/library/windows/desktop/ms684179.aspx>`_
   call:
 
      However, be aware that using SetDllDirectory effectively disables safe DLL
@@ -127,7 +127,7 @@ the document above):
   ``LOAD_LIBRARY_SEARCH_*`` flags to ``LoadLibraryEx`` to affect one call, or
   use ``SetDefaultDllDirectories`` to set the default flags for the process.
   See `LoadLibraryEx API doc
-  <http://msdn.microsoft.com/en-us/library/windows/desktop/ms684179(v=vs.85).aspx>`_
+  <https://msdn.microsoft.com/en-us/library/windows/desktop/ms684179(v=vs.85).aspx>`_
   for detail.  Flags are:
 
   * ``LOAD_LIBRARY_SEARCH_APPLICATION_DIR`` - search directory containing
@@ -167,7 +167,7 @@ the document above):
   ``c:\path\to\my.dll`` does not exist, the call fails and the other paths do
   not get searched, at least on XP SP2).  Microsoft refers to this search
   order as the `alternate DLL search order
-  <http://msdn.microsoft.com/en-us/library/windows/desktop/ms682586.aspx#alternate_search_order_for_desktop_applications>`_.
+  <https://msdn.microsoft.com/en-us/library/windows/desktop/ms682586.aspx#alternate_search_order_for_desktop_applications>`_.
 
   Experiments suggest that, if you first set DLL search order with
   ``LOAD_LIBRARY_SEARCH_*`` flags to ``SetDefaultDllDiectories``, then call
@@ -197,10 +197,10 @@ the document above):
   explorer`_ for dissent as to whether this redirection actually works, tested
   on XP SP2.
 
-.. _LoadLibraryEx API: http://msdn.microsoft.com/en-us/library/windows/desktop/ms684179(v=vs.85).aspx
-.. _AddDllDirectory API: http://msdn.microsoft.com/en-us/library/windows/desktop/hh310513(v=vs.85).aspx
-.. _KB2533623: http://support.microsoft.com/kb/2533623
-.. _redirection file: http://msdn.microsoft.com/en-us/library/windows/desktop/ms682600%28v=vs.85%29.aspx
+.. _LoadLibraryEx API: https://msdn.microsoft.com/en-us/library/windows/desktop/ms684179(v=vs.85).aspx
+.. _AddDllDirectory API: https://msdn.microsoft.com/en-us/library/windows/desktop/hh310513(v=vs.85).aspx
+.. _KB2533623: https://support.microsoft.com/kb/2533623
+.. _redirection file: https://msdn.microsoft.com/en-us/library/windows/desktop/ms682600%28v=vs.85%29.aspx
 .. _loadlibrary explorer: http://www.flounder.com/loadlibrary_explorer.htm
 
 
@@ -212,13 +212,13 @@ Side by side assemblies
 
 You can specify exactly which DLLs get loaded for any executable using
 `side by side assemblies
-<http://msdn.microsoft.com/en-us/library/windows/desktop/dd408052(v=vs.85).aspx>`_.
+<https://msdn.microsoft.com/en-us/library/windows/desktop/dd408052(v=vs.85).aspx>`_.
 
 These are often abbreviated to SxS.
 
 The terminology of SxS can be very confusing. To help, here is a careful set of
 `SxS definitions
-<http://binglongx.wordpress.com/2009/11/18/dll-manifest-assembly-search-path>`_
+<https://binglongx.wordpress.com/2009/11/18/dll-manifest-assembly-search-path>`_
 
 An "executable" in the following can be a DLL or an EXE (``.exe``).
 
@@ -299,14 +299,14 @@ A DLL *can* have an assembly manifest as well as an application manifest,
 because the DLL might depend on other assemblies.  Therefore the resource ID for
 an *assembly* manifest embedded in a DLL is 1, and the resource ID for an
 *application* manifest embedded in a DLL is 2 (see `DLLs and resource ID 2
-manifests <http://blogs.msdn.com/b/jonwis/archive/2006/01/17/514192.aspx>`_).
+manifests <https://blogs.msdn.com/b/jonwis/archive/2006/01/17/514192.aspx>`_).
 
 When Windows loads the executable file, it looks for an application manifest.
 If it finds one, it creates a new `activation context`_.  It then looks for and
 loads DLLs within this new context.  If a DLL gets loaded in the new context, it
 overrides any DLL of the same name that was loaded previously (`SxS activation
 context
-<http://blogs.msdn.com/b/junfeng/archive/2006/03/19/sxs-activation-context-activate-and-deactivate.aspx>`_).
+<https://blogs.msdn.com/b/junfeng/archive/2006/03/19/sxs-activation-context-activate-and-deactivate.aspx>`_).
 This is what allows us (in our example) to make sure that our own
 ``myruntime.dll`` gets loaded instead of using - say - a DLL with the same name
 that has already been loaded.
@@ -318,14 +318,14 @@ the `assembly searching sequence`_.
 There's an example application manifest at the bottom of the `application
 manifest`_ page.
 
-.. _application manifest: http://msdn.microsoft.com/en-us/library/aa374191.aspx
-.. _assembly manifest: http://msdn.microsoft.com/en-us/library/aa374219(v=vs.85).aspx
-.. _embedding a manifest: http://msdn.microsoft.com/en-us/library/ms235591.aspx
-.. _mt.exe: http://msdn.microsoft.com/en-us/library/aa375649(VS.85).aspx
-.. _activation context: http://msdn.microsoft.com/en-us/library/aa374153(v=vs.85).aspx
-.. _assembly searching sequence: http://msdn.microsoft.com/en-us/library/aa374224(v=vs.85).aspx
-.. _private assembly: http://msdn.microsoft.com/en-us/library/ff951638(v=vs.85).aspx
-.. _shared assembly: http://msdn.microsoft.com/en-us/library/aa375996.aspx
+.. _application manifest: https://msdn.microsoft.com/en-us/library/aa374191.aspx
+.. _assembly manifest: https://msdn.microsoft.com/en-us/library/aa374219(v=vs.85).aspx
+.. _embedding a manifest: https://msdn.microsoft.com/en-us/library/ms235591.aspx
+.. _mt.exe: https://msdn.microsoft.com/en-us/library/aa375649(VS.85).aspx
+.. _activation context: https://msdn.microsoft.com/en-us/library/aa374153(v=vs.85).aspx
+.. _assembly searching sequence: https://msdn.microsoft.com/en-us/library/aa374224(v=vs.85).aspx
+.. _private assembly: https://msdn.microsoft.com/en-us/library/ff951638(v=vs.85).aspx
+.. _shared assembly: https://msdn.microsoft.com/en-us/library/aa375996.aspx
 
 Expanding the search path for assemblies
 ========================================
@@ -341,28 +341,27 @@ feature
     is unavailable on systems earlier than Windows Server 2008 R2 and Windows 7
 
 (see `application configuration file`_).  There is an example configuration file
-in this `stackoverflow answer on SxS searching
-<http://stackoverflow.com/questions/10389197/can-i-modify-the-side-by-side-assembly-search-sequence>`_.
+in this `stackoverflow answer on SxS searching <https://stackoverflow.com/q/10389197>`_.
 
-.. _application configuration file: http://msdn.microsoft.com/en-us/library/aa374182.aspx
+.. _application configuration file: https://msdn.microsoft.com/en-us/library/aa374182.aspx
 
 Some useful links
 =================
 
 * `MS overview of side by side assemblies
-  <http://msdn.microsoft.com/en-us/library/windows/desktop/ff951640(v=vs.85).aspx>`_
+  <https://msdn.microsoft.com/en-us/library/windows/desktop/ff951640(v=vs.85).aspx>`_
 * `Side by side assembly page on Wikipedia
-  <http://en.wikipedia.org/wiki/Side-by-side_assembly>`_
+  <https://en.wikipedia.org/wiki/Side-by-side_assembly>`_
 * `Blog on application manifests
-  <http://blogs.msdn.com/b/patricka/archive/2009/12/09/answers-to-several-application-manifest-mysteries-and-questions.aspx>`_
+  <https://blogs.msdn.com/b/patricka/archive/2009/12/09/answers-to-several-application-manifest-mysteries-and-questions.aspx>`_
 * Some useful posts on side-by-side assemblies and manifests by user FarProc on
   the MS forums:
 
-  * http://social.msdn.microsoft.com/Forums/vstudio/en-US/8aa6eb67-5429-41bf-bacb-3b6423e8edd1/vc-load-different-versions-of-the-dll-in-the-same-application?forum=vcgeneral
-  * http://social.msdn.microsoft.com/Forums/vstudio/en-US/b3eaa07f-7f92-4693-8aa1-b8fee0b92d2f/cannot-load-2-dlls-with-same-name-but-different-versions?forum=vcgeneral
-  * http://social.msdn.microsoft.com/Forums/windowsdesktop/en-US/3e82b658-e070-4b88-aaf2-0649ddb222d2/how-to-write-manifest-file-to-pick-up-dlls-via-dll-redirection
+  * https://social.msdn.microsoft.com/Forums/vstudio/en-US/8aa6eb67-5429-41bf-bacb-3b6423e8edd1/vc-load-different-versions-of-the-dll-in-the-same-application?forum=vcgeneral
+  * https://social.msdn.microsoft.com/Forums/vstudio/en-US/b3eaa07f-7f92-4693-8aa1-b8fee0b92d2f/cannot-load-2-dlls-with-same-name-but-different-versions?forum=vcgeneral
+  * https://social.msdn.microsoft.com/Forums/windowsdesktop/en-US/3e82b658-e070-4b88-aaf2-0649ddb222d2/how-to-write-manifest-file-to-pick-up-dlls-via-dll-redirection
 * `nmake exanples for embedding manifests
-  <http://blogs.msdn.com/b/nikolad/archive/2005/06/05/425359.aspx>`_
+  <https://blogs.msdn.com/b/nikolad/archive/2005/06/05/425359.aspx>`_
 
 **************************
 Analyzing DLL dependencies
