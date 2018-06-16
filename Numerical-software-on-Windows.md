@@ -3,8 +3,8 @@
 This is a survey of the build dependencies of numerical software on Windows.
 
 Fast numerics need optimized libraries for
-[BLAS](http://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms) and
-[LAPACK](http://en.wikipedia.org/wiki/LAPACK).   They also need a Fortran
+[BLAS](https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms) and
+[LAPACK](https://en.wikipedia.org/wiki/LAPACK).   They also need a Fortran
 compiler to make use of standard Fortran numerical libraries.
 
 Most numerical programming development happens in Unix, and most open-source
@@ -15,13 +15,13 @@ Unix-like build system such as `make` and `autoconf`.
 
 A selected list:
 
-* [numpy and scipy](http://scipy.org) numerical libraries for Python
-* [R](http://www.r-project.org) language for statistical computing
+* [numpy and scipy](https://scipy.org) numerical libraries for Python
+* [R](https://www.r-project.org) language for statistical computing
 * [GNU Octave](https://www.gnu.org/software/octave) numerical computing
   language
 * [Sage](http://sagemath.org) mathematics software system
-* [Scilab](http://www.scilab.org) software for numerical computation
-* [Julia](http://julialang.org) dynamic programming language for technical
+* [Scilab](https://www.scilab.org) software for numerical computation
+* [Julia](https://julialang.org) dynamic programming language for technical
   computing
 
 All of these need to compile Fortran code and use BLAS / LAPACK libraries -
@@ -33,29 +33,29 @@ see below.
 
 #### Microsoft Visual Studio
 
-See [Visual Studio page on Wikipedia](http://en.wikipedia.org/wiki/Microsoft_Visual_Studio).
+See [Visual Studio page on Wikipedia](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio).
 This is the platform compiler for Windows.  Express edition is free to
 download. Compiles C and C++, but Microsoft does not make a Fortran compiler.
 
 See [MSVC and
-Python](http://matthew-brett.github.io/pydagogue/python_msvc.html) for a list
+Python](https://matthew-brett.github.io/pydagogue/python_msvc.html) for a list
 of MS Visual C versions and download links.
 
-[Free x86 and AMD64 (x86-64) VC90 c-compilers for Python-2.7 are now available from Microsoft.](http://www.microsoft.com/en-us/download/details.aspx?id=44266)
+[Free x86 and AMD64 (x86-64) VC90 c-compilers for Python-2.7 are now available from Microsoft.](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 
 #### Cygwin
 
-[Cygwin](http://www.cygwin.com) is a Unix-like environment on Windows.  It
+[Cygwin](https://www.cygwin.com) is a Unix-like environment on Windows.  It
 includes the full GNU compiler collection and the Unix build tools.  gcc
 compilers link against a C runtime in a Cygwin-specific DLL providing a POSIX
 compatibility layer.  This can cause problems when different libraries compile
 against different versions of the DLL.  It is easy to run into problems with
 [multiple copies of the
-DLL](http://cygwin.com/faq.html#faq.using.multiple-copies)
+DLL](https://cygwin.com/faq.html#faq.using.multiple-copies)
 
 #### MinGW
 
-See [MinGW page on Wikipedia](http://en.wikipedia.org/wiki/Mingw).
+See [MinGW page on Wikipedia](https://en.wikipedia.org/wiki/MinGW).
 
 MinGW is a port of of the GNU compiler collection to Windows that links
 against the Microsoft C runtime libraries.  It is 32-bit only.
@@ -63,7 +63,7 @@ against the Microsoft C runtime libraries.  It is 32-bit only.
 #### MinGW-w64
 
 See [MingGW-w64 sourceforge page](http://mingw-w64.sourceforge.net) and
-[section in MinGW wikipedia article](http://en.wikipedia.org/wiki/MinGW#MinGW-w64)
+[section in MinGW wikipedia article](https://en.wikipedia.org/wiki/MinGW#MinGW-w64)
 
 Another port of of the GNU compiler collection to Windows implementing
 multilib (32- and 64- bit compilation from the same compiler).
@@ -72,7 +72,7 @@ Much younger than the MinGW project, and under rapid development.
 
 #### Intel compilers
 
-See [Intel C compilers](http://software.intel.com/en-us/c-compilers). Seem to
+See [Intel C compilers](https://software.intel.com/en-us/c-compilers). Seem to
 be somewhere upward of $1000 for Windows C compiler.
 
 See the [Intel developer license
@@ -113,33 +113,33 @@ See: [mingwpy discussion of BLAS / LAPACK](http://mingwpy.github.io/blas_lapack.
 
 The options for a 64-bit Fortran compiler on Windows are:
 
-* [Cygwin gfortran](http://cygwin.com/cygwin/packages/x86_64/gcc-fortran)
+* [Cygwin gfortran](https://cygwin.com/cygwin/packages/x86_64/gcc-fortran)
 * MinGW-w64 gfortran
-* [Intel Fortran](http://software.intel.com/en-us/fortran-compilers).  "From
+* [Intel Fortran](https://software.intel.com/en-us/fortran-compilers).  "From
   $849".  From [this forum
   discussion](https://software.intel.com/en-us/forums/intel-visual-fortran-compiler-for-windows/topic/626497),
   even libraries that are statically linked to the Intel Fortran runtime are
   covered by the same end-user license, and specifically, the developer
   distributing the binaries is liable for Intel's legal fees if Intel gets
   sued as a result of using the binary (see above).
-* [Portland Group Visual Fortran](http://www.pgroup.com/products/pvf.htm).
+* [Portland Group Visual Fortran](https://www.pgroup.com/products/pvf.htm).
   [Free license offer](https://www.pgroup.com/purchase/freepvf.php) for US and
   German academics until June 30th 2014. The [license for run-time
-  files](http://www.pgroup.com/doc/LICENSE.txt) forces us to add a clause to
+  files](https://www.pgroup.com/doc/LICENSE.txt) forces us to add a clause to
   our license forbidding disassembly of their run-times, and makes us liable
   for their legal fees if they are sued, making it very unattractive for open
   source development.  Standard cost appears to be $140 for a single seat
   Academic license.
-* [Absoft](http://www.fortran.com/products-page) (from $289 academic, $697
+* [Absoft](https://www.fortran.com/products-page) (from $289 academic, $697
   commercial).
 * gfortran from [Fortran tools for
-  Windows](http://www.fortran.com/products-page/compilers/fortrantools-for-windows)
-* [NAG Fortran builder](http://www.nag.com/nagware/NP/fortranbuilder.asp)
+  Windows](https://www.fortran.com/products-page/compilers/fortrantools-for-windows)
+* [NAG Fortran builder](https://www.nag.com/nag-fortran-builder)
 * [Lahey Fortran](http://www.lahey.com/lf75/lf75.htm) - from $175 for
   an educational license for Lahey / GNU Fortran.
-* [Simply Fortran](http://packages.simplyfortran.com) - GNU Fortran with an
+* [Simply Fortran](https://packages.simplyfortran.com) - GNU Fortran with an
   IDE and package manager.  It is free to download, but will disable some of
-  the features of the IDE [after 30 days](http://simplyfortran.com/download)
+  the features of the IDE [after 30 days](https://simplyfortran.com/download)
   unless you register. Registration costs $99.  I (MB) emailed the
   support email on April 7 2016 to ask if SimplyFortran was able to link with
   the MSVC 2015 runtime (the MSVC version used to build Python 3.5), but have
@@ -148,11 +148,11 @@ The options for a 64-bit Fortran compiler on Windows are:
   compiler](https://www.llnl.gov/news/nnsa-national-labs-team-nvidia-develop-open-source-fortran-compiler-technology).
   Announced in November 2015, this "multi-year" project is expected to appear
   as a source code release by ["late
-  2016"](http://lists.llvm.org/pipermail/llvm-dev/2015-November/092404.html).
+  2016"](https://lists.llvm.org/pipermail/llvm-dev/2015-November/092404.html).
 
 If all Fortran code is compatible with Fortran 77, it is also possible to
 compile the Fortran code with a C compiler by converting the Fortran code to C
-with [f2c](http://en.wikipedia.org/wiki/F2c).
+with [f2c](https://en.wikipedia.org/wiki/F2c).
 
 ## Mixing Cygwin / MinGW and Visual Studio
 
@@ -172,7 +172,7 @@ MSVC runtime you want to link against.
 
 ## Unix-like build systems
 
-* [Cygwin](http://www.cygwin.com) contains a full range of Unix build tools.
+* [Cygwin](https://www.cygwin.com) contains a full range of Unix build tools.
 * [msys](http://www.mingw.org/wiki/MSYS) is "a collection of GNU utilities
   such as bash, make, gawk and grep to allow building of applications and
   programs which depend on traditionally UNIX tools to be present. It is
@@ -202,7 +202,7 @@ general to put our own ``mylibrary.dll`` into some system directory like
 version of the DLL that is also called ``mylibrary.dll``.
 
 For reference here is the [standard DLL search
-algorithm](http://msdn.microsoft.com/en-us/library/ms682586.aspx#standard_search_order_for_desktop_applications).
+algorithm](https://msdn.microsoft.com/en-us/library/ms682586.aspx#standard_search_order_for_desktop_applications).
 See this [exploration of DLL search
 settings](http://www.flounder.com/loadlibrary_explorer.htm) for more
 explanation.
@@ -213,13 +213,13 @@ Alternative strategies for finding the right DLL are:
   assuming the standard search order is in place.
 * Using the ``LOAD_WITH_ALTERED_SEARCH_PATH`` flag to the DLL loading call
   ``LoadLibraryEx``.  In this case you get the [alternate DLL search
-  algorithm](http://msdn.microsoft.com/en-us/library/windows/desktop/ms682586.aspx#alternate_search_order_for_desktop_applications),
+  algorithm](https://msdn.microsoft.com/en-us/library/windows/desktop/ms682586.aspx#alternate_search_order_for_desktop_applications),
   which looks in the directory containing the loading DLL instead of the
   directory containing the calling executable.
 * Setting an extra DLL search directory with
-  [SetDllDirectory](http://msdn.microsoft.com/en-us/library/windows/desktop/ms686203.aspx).
+  [SetDllDirectory](https://msdn.microsoft.com/en-us/library/windows/desktop/ms686203.aspx).
   The Microsoft documentation on the
-  [LoadLibraryEx](http://msdn.microsoft.com/en-us/library/windows/desktop/ms684179.aspx>)
+  [LoadLibraryEx](https://msdn.microsoft.com/en-us/library/windows/desktop/ms684179.aspx)
   call says this about ``SetDllDirectory``:
 
   > However, be aware that using SetDllDirectory effectively disables safe DLL
@@ -228,20 +228,20 @@ Alternative strategies for finding the right DLL are:
   > default process search path.
 
   See the [standard DLL search
-  algorithm](http://msdn.microsoft.com/en-us/library/ms682586.aspx#standard_search_order_for_desktop_applications)
+  algorithm](https://msdn.microsoft.com/en-us/library/ms682586.aspx#standard_search_order_for_desktop_applications)
   for more detail on safe DLL search mode.
 * Adding a specific directory to the search path with
-  [AddDllDirectory](http://msdn.microsoft.com/en-us/library/windows/desktop/hh310513.asp).
+  [AddDllDirectory](https://msdn.microsoft.com/en-us/library/windows/desktop/hh310513.asp) (dead link).
   This only works for updated Windows 7 and later.
 * Using [private
-  assemblies](http://msdn.microsoft.com/en-us/library/windows/desktop/ff951638.aspx)
+  assemblies](https://msdn.microsoft.com/en-us/library/windows/desktop/ff951638.aspx)
   to specify a set of DLLs specific to the application.
 
 ## Building installers for numerical libraries on Windows
 
 ### Numpy / scipy
 
-See [Building numpy / scipy](http://www.scipy.org/scipylib/building).
+See [Building numpy / scipy](https://www.scipy.org/scipylib/building) (dead link).
 
 Standard Windows compile uses:
 
@@ -257,9 +257,9 @@ statically.
 ### R
 
 See [building R from
-source](http://cran.r-project.org/doc/manuals/R-admin.html#Building-from-source)
+source](https://cran.r-project.org/doc/manuals/R-admin.html#Building-from-source)
 and [R Windows
-toolset](http://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset).
+toolset](https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset).
 
 In the Windows toolset page, a typical quote:
 
@@ -268,21 +268,21 @@ In the Windows toolset page, a typical quote:
 > particular versions of the tools
 
 The R build depends on a customized set of [Windows tools for
-R](http://cran.r-project.org/bin/windows/Rtools). These include [copies of
+R](https://cran.r-project.org/bin/windows/Rtools). These include [copies of
 Cygwin command line
-tools](http://cran.r-project.org/doc/manuals/R-admin.html#The-command-line-tools)
+tools](https://cran.r-project.org/doc/manuals/R-admin.html#The-command-line-tools)
 and a [copy of the MinGW-w64
-toolchain](http://cran.r-project.org/doc/manuals/R-admin.html#The-MinGW_002dw64-toolchain)
+toolchain](https://cran.r-project.org/doc/manuals/R-admin.html#The-MinGW_002dw64-toolchain)
 
 So, R uses:
 
 * MinGW / Cygwin copies for build tools
-* [Copies of reference BLAS](http://cran.r-project.org/bin/windows/base/rw-FAQ.html#Can-I-use-a-fast-BLAS_003f)
+* [Copies of reference BLAS](https://cran.r-project.org/bin/windows/base/rw-FAQ.html#Can-I-use-a-fast-BLAS_003f)
 * MinGW for Fortran
 
 ### Octave
 
-See [Octave for Windows](http://wiki.octave.org/Octave_for_Microsoft_Windows)
+See [Octave for Windows](https://wiki.octave.org/Octave_for_Microsoft_Windows)
 and [Octave-forge Windows
 directory](https://sourceforge.net/p/octave/code/HEAD/tree/trunk/octave-forge/admin/Windows/).
 
@@ -299,7 +299,7 @@ page says:
 > results.
 
 There is a [current Octave build for
-windows](http://article.gmane.org/gmane.comp.gnu.octave.maintainers/38124)
+windows](http://article.gmane.org/gmane.comp.gnu.octave.maintainers/38124) (dead link)
 using the [MXE cross compiler](http://mxe.cc).
 
 Tools, BLAS and Fortran use are a little confusing across the range of Octave
@@ -320,18 +320,18 @@ builds:
 ### Sage
 
 See [installing sage from
-source](http://www.sagemath.org/doc/installation/source.html)
+source](http://doc.sagemath.org/html/en/installation/source.html)
 
 Sage can only be built on Cygwin on Windows.  Uses:
 
 * Cygwin for build chain
-* [Blas from ATLAS](http://www.sagemath.org/doc/installation/source.html#system-specific-requirements)
+* [Blas from ATLAS](https://www.sagemath.org/doc/installation/source.html#system-specific-requirements)
 * Fortran from gfortran
 
 ### Scilab
 
 See [compiling scilab for
-Windows](http://wiki.scilab.org/Compiling%20Scilab%205.x%20under%20Windows)
+Windows](https://wiki.scilab.org/Compiling%20Scilab%205.x%20under%20Windows)
 
 The instructions include this command to checkout requirements for Windows:
 
@@ -345,8 +345,8 @@ So:
 * MSVC for build chain
 * One of reference BLAS, ATLAS, OpenBLAS, MKL
 * [Intel Fortran XE
-  2011](http://wiki.scilab.org/Visual%20Studio%20C%2B%2B%202008%20Pro%20%26%20Intel%20Fortran%2011)
-  or [f2c](http://wiki.scilab.org/Visual%20Studio%20C%2B%2B%202008%20Express)
+  2011](https://wiki.scilab.org/Visual%20Studio%20C%2B%2B%202008%20Pro%20%26%20Intel%20Fortran%2011)
+  or [f2c](https://wiki.scilab.org/Visual%20Studio%20C%2B%2B%202008%20Express)
   for Fortran sources.
 
 ### Julia
