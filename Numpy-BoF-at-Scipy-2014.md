@@ -13,16 +13,16 @@ This is my (Chuck's) first cut at listing topics for discussion.
     1. Generalized ufuncs, not all ufuncs that can be generalized have been.
     2. Implementation of the `@` operator.
     3. Datetime, Pandas vs Dynd vs Numpy, can we all agree on one implementation:
-        - http://mail.scipy.org/pipermail/numpy-discussion/2013-April/066038.html
-        - http://mail.scipy.org/pipermail/numpy-discussion/2014-March/069554.html
+        - https://mail.scipy.org/pipermail/numpy-discussion/2013-April/066038.html
+        - https://mail.scipy.org/pipermail/numpy-discussion/2014-March/069554.html
 
         A C++ standard proposal for datetime format:
         http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3344.pdf
 
     4. Problems: new types, missing values, inheritance from ndarray.
     5. Text array issues: (bytes, vs string vs unicode, py2 vs py3):
-       - http://mail.scipy.org/pipermail/numpy-discussion/2014-January/068622.html
-       - http://mail.scipy.org/pipermail/numpy-discussion/2014-January/068702.html
+       - https://mail.scipy.org/pipermail/numpy-discussion/2014-January/068622.html
+       - https://mail.scipy.org/pipermail/numpy-discussion/2014-January/068702.html
 * Status of Dynd and how it differs from Numpy
     1. Mark Wiebe ?
 * Avoiding the python2 -> python3 debacle
