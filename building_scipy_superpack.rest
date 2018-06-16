@@ -15,11 +15,11 @@ MakeNsis is part of the NSIS package: http://nsis.sourceforge.net/Download
 
 The current MinGW ``mingw-get-setup.exe`` installer gave me build errors with an
 incorrect address in a ``.data`` segment, which compiling scipy.  I found the
-GUI install here: http://sourceforge.net/projects/mingw/files/Installer/ - but I
+GUI install here: https://sourceforge.net/projects/mingw/files/Installer/ - but I
 suggest you don't use it.
 
 I then tried downloading ``mingw-get`` from here:
-http://sourceforge.net/projects/mingw/files/Installer/mingw-get/mingw-get-0.6.2-beta-20131004-1/mingw-get-0.6.2-mingw32-beta-20131004-1-bin.tar.xz/download
+https://sourceforge.net/projects/mingw/files/Installer/mingw-get/mingw-get-0.6.2-beta-20131004-1/mingw-get-0.6.2-mingw32-beta-20131004-1-bin.tar.xz/download
 
 I unpacked into ``c:\mingw`` with 7-zip, so I now had a file
 ``c:\mingw\bin\mingw-get``.  Then::
@@ -30,8 +30,7 @@ I unpacked into ``c:\mingw`` with 7-zip, so I now had a file
 as per instructions `here <http://mingw-users.1079350.n2.nabble.com/How-do-I-install-mingw-gcc-3-4-5-td5604746.html>`_.
 
 My first compile I ran into an odd runtime error, discussed in `this
-stackoverflow post
-<http://stackoverflow.com/questions/18649173/how-to-solve-undefined-reference-to-chkstk-ms-on-mingw>`_.
+stackoverflow post <https://stackoverflow.com/q/18649173>`_.
 I followed the instructions there::
 
     mingw-get upgrade "mingwrt=3.18.*"
