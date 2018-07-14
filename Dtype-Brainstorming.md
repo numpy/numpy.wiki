@@ -32,17 +32,17 @@ User Stories
     - bitmask
     - record-like array
     - optional
-- quaternion 
+- quaternion
     - https://github.com/martinling/numpy_quaternion
     - https://github.com/moble/quaternion
+- a general pointer dtype that does memory packagement
 - xdress (https://github.com/xdress/xdress)
 - ndtypes (https://ndtypes.readthedocs.io/)
-
 
 Motivations
 -----------
 
-Replacing subclassing, which is quite fragile
+Replacing subclassing, which is quite fragile.
 
 Dtype requirements
 ------------------
@@ -58,9 +58,14 @@ Dtype requirements
     -  For example can a unit dtype push a method `.to` up to the ndarray class to convert to a different unit
     -  Or can a datetime dtype push a `.year` or `.dayofweek` up to the ndarray class
     -  This *can* be done -- but *should* it be done?
-- Can implement logic in Python, and more easily in C.
-    - Ideally would reuse existing protocols for duck arrays, e.g., `__array_ufunc__` and `__array_function__`.
-    - Need to be able to write dtypes in C/C++/Cython, too
+- Two use cases: writing high-level dtypes in Python and low-level dtypes in C:
+    - We need new capabilities for C dtypes:
+        - At the C level, the current interface is quite cumbersome. It would be nice to have something easier for use with C/C++/Cython.
+        - At a low-level, ufunc loops need access to dtype metadata (e.g., this is why we don't have ufuncs for strings in NumPy)
+        - A new primitive data type for pointers would be broadly useful (e.g., for managing strings or geometric objects).
+    - We need to be able to write custom dtypes in Python
+        - This would be particularly useful for high level dtypes like units or categorical, which can be written in terms of a primitive data types plus some metadata.
+        - Ideally, custom dtypes would reuse existing protocols for duck arrays, e.g., `__array_ufunc__` and `__array_function__`.
 - Mechanism for extended dtypes to go from strings to dtypes
     - Parse `dtype='my_dtype[options]'` into the dtype constructor somehow.
     - DSL? Are we parsing?
@@ -156,7 +161,6 @@ a * b == np.ones((5,), dtype=UnitDType('meters/seconds'))
 -  ``.astype('units[ft]')`` could work, but it would be nice to specify just ``.convert('ft')``
 -  `__add__` etc should be handled by `__array_ufunc__`
 -  Units here might be a specific case of something more general
-
 
 ### Strings
 
