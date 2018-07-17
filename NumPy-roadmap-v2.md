@@ -1,5 +1,10 @@
 # Numpy roadmap v2
 
+*Note that this is meant as a roadmap only. We have in mind a hierarchy of documents/content here:*
+- at the highest level a single roadmap, containing only the most important NEPs and other important ideas (including non-code ones like "revamp numpy.org". This overview can live at http://www.numpy.org/neps/ but is not a NEP itself (more like an umbrella for them).
+- then individual NEPs for single ideas.
+- then a larger list of issues tagged with "wish list" that include ideas that are not yet written up as NEPs, and things that are too small for a NEP.
+
 Brainstorming from Berkeley / BOF discussion: https://hackmd.io/ZBvbHpwvRFKOeiLzpxrtaA
 
 Notes from the March 21, 2018 NEP sprint:
