@@ -1,16 +1,18 @@
 # Numpy roadmap v2
 
-*Note that this is meant as a roadmap only. We have in mind a hierarchy of documents/content here:*
-- at the highest level a single roadmap, containing only the most important NEPs and other important ideas (including non-code ones like "revamp numpy.org". This overview can live at http://www.numpy.org/neps/ but is not a NEP itself (more like an umbrella for them).
-- then individual NEPs for single ideas.
-- then a larger list of issues tagged with "wish list" that include ideas that are not yet written up as NEPs, and things that are too small for a NEP.
+*Note that this is meant as a roadmap only (and is still very much draft). We have in mind a hierarchy of documents/content here:*
+- *at the highest level a single roadmap, containing only the most important NEPs and other important ideas (including non-code ones like "revamp numpy.org". This overview can live at http://www.numpy.org/neps/ but is not a NEP itself (more like an umbrella for them).*
+- *then individual NEPs for single ideas.*
+- *then a larger list of issues tagged with "wish list" that include ideas that are not yet written up as NEPs, and things that are too small for a NEP.*
 
-Brainstorming from Berkeley / BOF discussion: https://hackmd.io/ZBvbHpwvRFKOeiLzpxrtaA
+*Furthermore there should be a document saying "this is what we plan to work on in the context of the NumPy grant".  That will include things from the roadmap, and also things like "triage issues, write better docs".*
 
-Notes from the March 21, 2018 NEP sprint:
+Related content:
+
+- Brainstorming from Berkeley / BOF discussion: https://hackmd.io/ZBvbHpwvRFKOeiLzpxrtaA
+- Notes from the March 21, 2018 NEP sprint:
 https://docs.google.com/document/d/10mmyZ2-9GDm4W_5xJIMnbSzxFrD55lJkNsH8F7UB_Fs/edit#
-
-Current "wish list" on the issue tracker: [link](https://github.com/numpy/numpy/issues?q=is%3Aopen+is%3Aissue+label%3A%2223+-+Wish+List%22)
+- Current "wish list" on the issue tracker: [link](https://github.com/numpy/numpy/issues?q=is%3Aopen+is%3Aissue+label%3A%2223+-+Wish+List%22)
 Needs cleaning up, but a good place to collect ideas that are pre-NEP or not a good NEP fit.
 
 ## Scope of NumPy
