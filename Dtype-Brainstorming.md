@@ -33,8 +33,8 @@ User Stories
     - record-like array
     - optional
 - quaternion
-    - https://github.com/martinling/numpy_quaternion
-    - https://github.com/moble/quaternion
+    - https://github.com/martinling/numpy_quaternion (outdated)
+    - https://github.com/moble/quaternion (maintianed)
 - a general pointer dtype that does memory packagement
 - xdress (https://github.com/xdress/xdress)
 - ndtypes (https://ndtypes.readthedocs.io/)
