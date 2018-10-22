@@ -7,8 +7,8 @@ User Stories
 ------------
 
 - units
-    - unyt (ndarray subclass)
-    - Pint (wrapper)
+    - [unyt](https://github.com/yt-project/unyt) (ndarray subclass)
+    - [Pint](https://github.com/hgrecco/pint) (wrapper via [__array_prepare__ and __array_wrap__](https://github.com/hgrecco/pint/blob/master/pint/unit.py#L237), see [comment](https://pint.readthedocs.io/en/latest/numpy.html#comments))
     - astropy.units (ndarray subclass)
     - several others, see https://www.youtube.com/watch?v=N-edLdxiM40
 - enumerations / categorical
