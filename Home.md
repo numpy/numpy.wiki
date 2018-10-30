@@ -1,10 +1,9 @@
 Welcome to the numpy wiki!
 
-# Numpy Core
+# Numpy Core and development
 
 * [NEPS](https://www.numpy.org/neps/)
-* [[NumPy Roadmap]]
-
+* Common github queries for reviewers/maintainers [[Github Queries]]
 # General build issues
 
 * [[BLAS desiderata]]
