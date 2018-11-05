@@ -4,29 +4,15 @@ This is for searching github.com, common git commands and problems can be found 
 
 Basic github search info is on [their page](https://help.github.com/articles/using-search-to-filter-issues-and-pull-requests/), here we provide some convienient clickable links
 
-### Open pull requests that have at least one approval
-https://github.com/numpy/numpy/pulls?utf8=%E2%9C%93&q=state%3Aopen+type%3Apr+review%3Aapproved
+### Open pull reqeusts
+[with at least one approval](https://github.com/numpy/numpy/pulls?utf8=%E2%9C%93&q=state%3Aopen+type%3Apr+review%3Aapproved)
 
-### Open pull requests sorted by least-commented. Exposes PRs that have not gotten any feedback
+[sorted by least-commented](https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Acomments-asc). Exposes PRs that have not gotten any feedback
 
-https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Acomments-asc
+[sorted by most-commented](https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Acomments-desc). Maybe time to close/merge and move on?
 
-### Open pull requests sorted by most-commented. Maybe time to close/merge and move on?
+[sorted by oldest](https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Acomments-desc
+[sorted by least-recently-updated](https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-asc)
 
-### Open pull requests sorted by oldest
-
-https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc
-
-### Open pull requests sorted by least-recently-updated
-
-https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-asc
-
-### Open pull requests with no labels
-
-https://github.com/numpy/numpy/pulls?q=is%3Aopen+is%3Apr+no%3Alabel
-
-
-
-
+[with no labels](https://github.com/numpy/numpy/pulls?q=is%3Aopen+is%3Apr+no%3Alabel)
