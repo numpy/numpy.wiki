@@ -4,7 +4,7 @@ This is for searching github.com, common git commands and problems can be found 
 
 Basic github search info is on [their page](https://help.github.com/articles/using-search-to-filter-issues-and-pull-requests/), here we provide some convienient clickable links
 
-### Open pull reqeusts
+### Open pull requests
 [with at least one approval](https://github.com/numpy/numpy/pulls?utf8=%E2%9C%93&q=state%3Aopen+type%3Apr+review%3Aapproved)
 
 [sorted by least-commented](https://github.com/numpy/numpy/pulls?q=is%3Apr+is%3Aopen+sort%3Acomments-asc). Exposes PRs that have not gotten any feedback
