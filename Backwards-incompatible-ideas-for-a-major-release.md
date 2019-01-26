@@ -5,3 +5,4 @@ This is a collection of ideas for changes that would break backwards compatibili
 - Dtype cleanup ideas (see https://github.com/numpy/numpy/issues/2899)
 - Dropping Python 2.7 support (not technically backwards incompatible, but important enough to be on this list...)
 - Make the `PyArray_Descr` and `PyUfunc_Object` structs opaque like we did with `PyArray_Object`, extracting `PyArray_Descr_Fields` etc - this allows us to make API changes more easily later.
+- overhaul casting rules to avoid things like `uint64 + int64 -> float64`. Perhaps use "C-like" casting instead. See https://github.com/numpy/numpy/issues/12525.
