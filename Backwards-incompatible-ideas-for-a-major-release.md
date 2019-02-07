@@ -7,3 +7,4 @@ This is a collection of ideas for changes that would break backwards compatibili
 - Make the `PyArray_Descr` and `PyUfunc_Object` structs opaque like we did with `PyArray_Object`, extracting `PyArray_Descr_Fields` etc - this allows us to make API changes more easily later.
 - overhaul casting rules to avoid things like `uint64 + int64 -> float64`. Perhaps use "C-like" casting instead. See https://github.com/numpy/numpy/issues/12525.
 - modify `NPY_SORTKIND` to allow different sorting algorithms (timsort, radixsort). THis requires a change in size of `PyArray_ArrFuncs` See https://github.com/numpy/numpy/pull/12586  https://github.com/numpy/numpy/pull/12586
+- Increase NPY_MAXARGS to more than 32, see https://github.com/numpy/numpy/issues/4398.
