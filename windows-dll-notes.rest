@@ -428,9 +428,8 @@ For example, default builds of scipy using Mingw-w64 will depend on gcc and
 gfortran run-time DLLs. There will be extensions needing these DLLs in several
 places in the scipy package tree. In that case we may want to have a single
 directory called ``dlls`` in the Scipy tree containing these DLLs.  We can put
-this directory on the DLL search path with DLL path tricks used in `this ctypes
-code fragment <https://pytools.codeplex.com/workitem/1627>`_ (thanks to Steve
-Dower for the fragment, Carl Kleffner for finding it).
+this directory on the DLL search path with DLL path tricks used in `this 
+code fragment <https://github.com/hanjohn/numpy/commit/1fcb19492c5a262baed79669c21410257bd34295>`_ which was part of NumPy, but caused problems for subsequent packages and so was removed.
 
 Some unsorted links that also seemed useful:
 
