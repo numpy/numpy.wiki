@@ -9,3 +9,4 @@ This is a collection of ideas for changes that would break backwards compatibili
 - modify `NPY_SORTKIND` to allow different sorting algorithms (timsort, radixsort). THis requires a change in size of `PyArray_ArrFuncs` See https://github.com/numpy/numpy/pull/12586  https://github.com/numpy/numpy/pull/12586
 - Increase NPY_MAXARGS to more than 32, see https://github.com/numpy/numpy/issues/4398.
 - Find a solution to issues created by `PyArray_Return`: That is, most numpy functions, importantly ufuncs, convert 0-D array results to scalars when returning. This could be a breaking change returning arrays always, or more complex solutions. Possible steps forward that do not require breakage (immediately) are discussed in https://github.com/numpy/numpy/issues/13105.
+- implement radixsort once sort ABI can be changed, see https://github.com/numpy/numpy/pull/12586
