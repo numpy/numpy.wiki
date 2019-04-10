@@ -8,7 +8,7 @@ NumPy would like help honing its documentation through the [Google Season of Doc
 Restructure the Documentation
 -----------------------------
 
-The documentation has grown over time, and needs some reorganization. Some content pages are too long and should be [broken into heirarchies](http://www.numpy.org/devdocs/reference/ufuncs.html). Some of the [internal table of content](http://www.numpy.org/devdocs/reference/routines.html) pages could also be organized into heirarchies of related functionality. The applicant would work with the mentors to redesign the structure, making it more friendly and better adapting to non-desktop viewing.
+The documentation has grown over time, and needs some reorganization. Some content pages are too long and should be [broken into heirarchies](http://www.numpy.org/devdocs/reference/ufuncs.html). Some of the [internal table of content](http://www.numpy.org/devdocs/reference/routines.html) pages could also be organized into heirarchies of related functionality. The applicant would work with the mentors to redesign the structure, making it more friendly and better adapted to non-desktop viewing.
 
 Adding Non-Textual Elements
 ---------------------------
