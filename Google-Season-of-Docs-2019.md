@@ -3,7 +3,9 @@ NumPy and the Google Season of Docs
 
 [NumPy](https://github.com/numpy/numpy), the fundamental package for scientific computing in Python, not only provides a technical solution for storing and working with homogeneous data in Python, but its [extensive documentation](http://www.numpy.org/devdocs/index.html) provides a wealth of knowledge about accepted best practices for low-level processing in the hottest area of computing today: data science.
 
-NumPy would like help honing its documentation through the [Google Season of Docs](https://developers.google.com/season-of-docs/) project. Here are a few ideas, as a starting point for discussion.
+NumPy would like help honing its documentation through the [Google Season of Docs](https://developers.google.com/season-of-docs/) project. If you are a documentation specialist with an interest in data science, please help us out.
+
+Here are a few ideas, as a starting point for discussion.
 
 Restructure the Documentation
 -----------------------------
