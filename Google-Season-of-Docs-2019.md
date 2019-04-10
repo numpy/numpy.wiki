@@ -5,7 +5,7 @@ NumPy and the Google Season of Docs
 
 NumPy would like help honing its documentation through the [Google Season of Docs](https://developers.google.com/season-of-docs/) project. If you are a documentation specialist with an interest in data science, please help us out.
 
-Here are a few ideas, as a starting point for discussion.
+Here are a few ideas to solve specific pain points.
 
 Restructure the Documentation
 -----------------------------
