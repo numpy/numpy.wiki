@@ -15,14 +15,14 @@ The documentation has grown over time, and needs some reorganization. Some conte
 Adding Non-Textual Elements
 ---------------------------
 
-The documentation is primarily textual. But many of the concepts such as [indexing](http://www.numpy.org/devdocs/user/basics.indexing.html) or [structured arrays](http://www.numpy.org/devdocs/user/basics.rec.html) could use images to enhance the text explanations.
+The documentation is primarily textual. But many of the concepts such as [indexing](http://www.numpy.org/devdocs/user/basics.indexing.html) or [structured arrays](http://www.numpy.org/devdocs/user/basics.rec.html) could use images or graphics to enhance the text explanations.
 
 Links to External References
 ----------------------------
 
-Some of the routines, especially around the more sophisticated functionality like [Fourier transforms](http://www.numpy.org/devdocs/reference/routines.fft.html?highlight=fft#module-numpy.fft) do reference external sources. While current when the pages were written, some of these are no longer reflect best current practice or even the true sources of the code used. Others are [lacking references](http://www.numpy.org/devdocs/reference/routines.polynomials.legendre.html). The applicant would work with the mentors and content experts from the community to better define the true current sources of algorithms used in NumPy.
+Some of the routines, especially around the more sophisticated functionality like [Fourier transforms](http://www.numpy.org/devdocs/reference/routines.fft.html?highlight=fft#module-numpy.fft) do reference external sources. While current when the pages were written, some of these are no longer reflect best current practice or even the true sources of the newer code currently used. Others are [lacking references](http://www.numpy.org/devdocs/reference/routines.polynomials.legendre.html). The applicant would work with the mentors and content experts from the community to better define the true current sources of algorithms used in NumPy.
 
-Tightening up Confusing Language
+Tightening Up Confusing Language
 --------------------------------
 
 NumPy has been around a long time. Version 1.4 [released in 2009](https://github.com/numpy/numpy/tags?after=v1.5.0rc1). is still in use on some platforms. The documentation is peppered with references to older versions of [NumPy](www.numpy.org/devdocs/reference/generated/numpy.diagonal.html). Some of these references are out-of-date since the versions are no longer used, and others should be de-emphasized as notes at the end of the page. The applicant would work with the mentors to tighten up deprecation statements and other confusing language.
