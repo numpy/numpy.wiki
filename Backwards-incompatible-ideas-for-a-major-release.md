@@ -3,8 +3,8 @@ This is a collection of ideas for changes that would break backwards compatibili
 ## Python APIs
 
 - Make the default integer type int64 at least on python 3, no matter what long is on the system (from @seberg).
-- ~~Dropping Python 2.7 support (not technically backwards incompatible, but important enough to be on this list...)~~ (Already happening!)
 - overhaul casting rules to avoid things like `uint64 + int64 -> float64`. Perhaps use "C-like" casting instead. See https://github.com/numpy/numpy/issues/12525.
+- Casting rules for arithmetic are value-dependent for scalars (https://github.com/numpy/numpy/issues/6240)
 - `result_type(int, str)` should be `object`, not `str`.
 - Require explicitly writing `dtype=object` to get an object dtype array.
 - Find a solution to issues created by `PyArray_Return`: That is, most numpy functions, importantly ufuncs, convert 0-D array results to scalars when returning. This could be a breaking change returning arrays always, or more complex solutions. Possible steps forward that do not require breakage (immediately) are discussed in https://github.com/numpy/numpy/issues/13105.
