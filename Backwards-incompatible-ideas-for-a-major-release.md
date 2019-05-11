@@ -17,3 +17,4 @@ This is a collection of ideas for changes that would break backwards compatibili
 - modify `NPY_SORTKIND` to allow different sorting algorithms (timsort, radixsort). THis requires a change in size of `PyArray_ArrFuncs` See https://github.com/numpy/numpy/pull/12586  https://github.com/numpy/numpy/pull/12586
 - Increase NPY_MAXARGS to more than 32, see https://github.com/numpy/numpy/issues/4398.
 - implement radixsort once sort ABI can be changed, see https://github.com/numpy/numpy/pull/12586
+- Remove promise to handle `NULL` as `Py_None` in object arrays (we do not use this, and it crashes hard, so could probably do it without a major release as well).
