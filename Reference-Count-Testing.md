@@ -10,6 +10,7 @@ To do this you need to:
     * simply pip3 install it.
  3. Make sure you have an up to date Cython (as of July 2019 the dev version) you may also want to apply https://github.com/cython/cython/pull/3027. Alternatively: Ignore any cython related leaks...
  4. Run `git clean -xdf` in the numpy directory (make sure not to delete any new work related files)
+ 5. **Apply https://github.com/numpy/numpy/pull/13871** or any test involving object arrays (and sometimes it is hard to see temporary ones) will cause false positives!
 
 You can now run: `python3-dbg  runtests.py -v -- -R 2:3`  (runs each test 2 times for "warm up" and then checks that the reference count does not change for another 3 runs).
 
