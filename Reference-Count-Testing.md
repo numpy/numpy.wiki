@@ -14,4 +14,4 @@ To do this you need to:
 
 You can now run: `python3-dbg  runtests.py -v -- -R 2:3`  (runs each test 2 times for "warm up" and then checks that the reference count does not change for another 3 runs).
 
-The numpy tests in master run cleanly (with the exception of f2py and one corner case), so using a debug install of NumPy, the same process can be used to test SciPy.
+The numpy tests in master run cleanly (with the exception of f2py, distutils, and one corner case), so using a debug install of NumPy, the same process can be used to test SciPy.
