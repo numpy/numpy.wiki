@@ -6,12 +6,12 @@ To do this you need to:
  1. Have a python debug build available (I use the `python3-dbg` as provided by debian)
  2. Install `pytest-leaks`:
     * Get `pytest-leaks` from https://github.com/abalkin/pytest-leaks
-    * You likely have to apply the (possibly dirty) diff from https://github.com/abalkin/pytest-leaks/issues/10#issuecomment-506558494
-    * simply pip3 install it.
- 3. Make sure you have an up to date Cython (as of July 2019 the dev version) you may also want to apply https://github.com/cython/cython/pull/3027. Alternatively: Ignore any cython related leaks...
+    * Use the branch/PR `https://github.com/abalkin/pytest-leaks/pull/11` (unless it is merged)
+    * `pip install .` (or `pip3`)
+ 3. Make sure you have an up to date Cython (as of July 2019 the dev version), since that fixes cython related leaks seen in numpy.
  4. Run `git clean -xdf` in the numpy directory (make sure not to delete any new work related files)
  5. **Apply https://github.com/numpy/numpy/pull/13871** or any test involving object arrays (and sometimes it is hard to see temporary ones) will cause false positives!
 
-You can now run: `python3-dbg  runtests.py -v -- -R 2:3`  (runs each test 2 times for "warm up" and then checks that the reference count does not change for another 3 runs).
+You can now run: `python3-dbg  runtests.py -v -- -R 2:3`  (runs each test 2 times for "warm up" and then checks that the reference count does not change for another 3 runs), or similar incarnations.
 
-The numpy tests in master run cleanly (with the exception of f2py, distutils, and one corner case), so using a debug install of NumPy, the same process can be used to test SciPy.
+The numpy tests in master run cleanly (with the exception of f2py, distutils, 2 tests that must fail and one or two corner cases), so using a debug install of NumPy, the same process can be used for example to test SciPy, with hopefully no, or few false positives due to errors inside of NumPy.
