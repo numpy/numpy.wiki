@@ -8,7 +8,7 @@ To do this you need to:
     * `pip install pytest-leaks`, note that you need version 3 for newer python version support.
  3. Make sure you have an up to date Cython (as of July 2019 the dev version), since that fixes cython related leaks seen in numpy (which may mean the development version).
  4. Run `git clean -xdf` in the numpy directory (make sure not to delete any new work related files)
- 5. **Apply https://github.com/numpy/numpy/pull/13871** or any test involving object arrays (and sometimes it is hard to see temporary ones) will cause false positives! (should be merged soon, in which case a development version will be fine).
+ 5. Use NumPy 1.18.dev or newer (newer than 2019-07-31), to avoid false positives with object arrays.
 
 You can now run: `python3-dbg  runtests.py -v -- -R 2:3`  (runs each test 2 times for "warm up" and then checks that the reference count does not change for another 3 runs), or similar incarnations.
 
