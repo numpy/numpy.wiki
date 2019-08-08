@@ -10,6 +10,6 @@ To do this you need to:
  4. Run `git clean -xdf` in the numpy directory (make sure not to delete any new work related files)
  5. Use NumPy 1.18.dev or newer (newer than 2019-07-31), to avoid false positives with object arrays.
 
-You can now run: `python3-dbg  runtests.py -v -- -R 2:3`  (runs each test 2 times for "warm up" and then checks that the reference count does not change for another 3 runs), or similar incarnations.
+You can now run: `python3-dbg  runtests.py -v -- -R 2:3 -s -k "not leaks_references"`  (runs each test 2 times for "warm up" and then checks that the reference count does not change for another 3 runs), or similar incarnations. Note that `-s` is necessary to disable the pytest output capture, which causes false positives (as of Aug. 2019). ` -k "not leaks_references"` filters out some tests which are known to leak (most of which are impossible to fix).
 
-The numpy tests in master run cleanly (with the exception of f2py, distutils, 2 tests that must fail and one or two corner cases), so using a debug install of NumPy, the same process can be used for example to test SciPy, with hopefully no, or few false positives due to errors inside of NumPy. (Some tests fail, becaues they cannot be run multiple times correctly)
+The numpy tests in master run cleanly (with the exception of distutils and a few marked tests most of which cannot be fixed; most likely there are still reference count errors for code with low test coverage), so using a debug install of NumPy, the same process can be used for example to test SciPy, with hopefully no, or few false positives due to errors inside of NumPy. (Some tests fail, becaues they cannot be run multiple times correctly)
