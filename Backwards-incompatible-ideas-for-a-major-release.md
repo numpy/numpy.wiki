@@ -2,7 +2,7 @@ This is a collection of ideas for changes that would break backwards compatibili
 
 ## Python APIs
 
-- Make the default integer type int64 at least on python 3, no matter what long is on the system (from @seberg).
+- Make the default integer type int64 at least on python 3, no matter what long is on the system (from @seberg). (Making the default integer equal to `intp` may be the simpler option that is at least predictable/easier to reason about.)
 - overhaul casting rules to avoid things like `uint64 + int64 -> float64`. Perhaps use "C-like" casting instead. See https://github.com/numpy/numpy/issues/12525.
 - Casting rules for arithmetic are value-dependent for scalars (https://github.com/numpy/numpy/issues/6240)
 - `result_type(int, str)` should be `object`, not `str`.
