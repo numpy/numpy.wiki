@@ -8,6 +8,7 @@ This is a collection of ideas for changes that would break backwards compatibili
 - `result_type(int, str)` should be `object`, not `str`.
 - Require explicitly writing `dtype=object` to get an object dtype array.
 - Find a solution to issues created by `PyArray_Return`: That is, most numpy functions, importantly ufuncs, convert 0-D array results to scalars when returning. This could be a breaking change returning arrays always, or more complex solutions. Possible steps forward that do not require breakage (immediately) are discussed in https://github.com/numpy/numpy/issues/13105.
+- Make the ufunc `out` argument force a higher precision loop (maybe possible without a major version increase?). https://mail.python.org/pipermail/numpy-discussion/2019-September/080106.html
 
 ## C APIs
 
