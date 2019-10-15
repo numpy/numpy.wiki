@@ -3,7 +3,7 @@ Welcome to the numpy wiki!
 # Numpy Core and development
 
 * [NEPS](https://www.numpy.org/neps/)
-* Common github queries for reviewers/maintainers [[Github Queries]]
+* Common [[Github Queries]] for reviewers/maintainers
 # General build issues
 
 * [[BLAS desiderata]]
