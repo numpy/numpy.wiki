@@ -33,12 +33,13 @@ As a community driven project we try to have all conversations about NumPy in pu
 NumPy serves many kinds of users: students new to programming or Python, educators, researchers, domain experts in one of the areas that NumPy covers, data scientists, library developers, packagers, and more. And NumPy's documentation is *huge* (the pdf version of the last release is over 1500 pages). **The challenge**: *provide ways to guide those users to the parts of the documentation most relevant to them.* We would love to work with a technical writer that is able to help us address this challenge.
 
 **Possible topics** include:
+- Creating high-level documentation, such as Tutorials and How-Tos, covering topics that are missing from the official documentation.
+- Finding and obtaining permission to adapt or rewrite good existing educational material about NumPy from other sources.
 - Creating a new "Explanations" section, organizing the content currently scattered through the reference documentation.
-- Producing a roadmap or list of work items for engaging the community in further documentation work (we have a lot of contributors, channeling their energy by setting the right goals and priorities could have a lot of impact). This may include making explicit what different kinds of users need to see.
 - Rewriting a section of the User Guide (that can then serve as a template for other/new sections).
-- Adding non-textual images or graphics to enhance the textual explanations
+- Adding non-textual images or graphics to enhance the textual explanations.
 - Updating out-of-date references and refactoring content to latest best
-  practices
+  practices.
 - Integrating the documentation more cleanly with the growing body of on-line literature on scientific computing, data science, resources for learning Python, NumPy, and performance considerations when writing code.
 
 We assume that the technical writer who will take on this project is not yet familiar with NumPy and its community. This means time will need to be built into the project plan at the start to get familiar with it. Mentors will be able to provide walkthroughs, set up time for discussing with or interviewing different kinds of end users and content experts. We are open to listening to writers' suggestions and contributions. 
