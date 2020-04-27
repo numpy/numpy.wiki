@@ -60,6 +60,6 @@ We assume that the technical writer who will take on this project is not yet fam
   books on "python-scipy". Many of those books are about the "SciPy ecosystem",
   which has NumPy at its core.
 
-**Mentors**: Ralf Gommers, Matti Picus
+**Mentors**: Melissa Mendonca Weber, Ralf Gommers, Matti Picus
 
-(Deadline: May 4 2020)
+_(Org application deadline: May 4 2020, Technical writer exploration phase May 11 - June 8, 2020)_
