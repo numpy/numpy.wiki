@@ -40,7 +40,7 @@ NumPy serves many kinds of users: students new to programming or Python, educato
 - Updating out-of-date references and refactoring content to latest best
   practices.
 - Integrating the documentation more cleanly with the growing body of on-line literature on scientific computing, data science, resources for learning Python, NumPy, and performance considerations when writing code.
-- Consult the [SciPy user survey](https://github.com/mkg33/GSoD/blob/master/user_survey_summary.pdf) (conducted in 2019) to get an overview of the most common features / improvements the community would like to be implemented in the future.
+- Consult the [SciPy user survey](https://github.com/mkg33/GSoD/blob/master/user_survey_summary.pdf) (conducted in 2019) to get an overview of the most common features / improvements the community would like to see implemented in the future.
 
 We assume that the technical writer who will take on this project is not yet familiar with NumPy and its community. This means time will need to be built into the project plan at the start to get familiar with it. Mentors will be able to provide walkthroughs, set up time for discussing with or interviewing different kinds of end users and content experts. We are open to listening to writers' suggestions and contributions. 
 
