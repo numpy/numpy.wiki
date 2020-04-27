@@ -34,7 +34,6 @@ NumPy serves many kinds of users: students new to programming or Python, educato
 
 **Possible topics** include:
 - Creating high-level documentation, such as Tutorials and How-Tos, covering topics that are missing from the official documentation.
-- Finding and obtaining permission to adapt or rewrite good existing educational material about NumPy from other sources.
 - Creating a new "Explanations" section, organizing the content currently scattered through the reference documentation.
 - Rewriting a section of the User Guide (that can then serve as a template for other/new sections).
 - Adding non-textual images or graphics to enhance the textual explanations.
@@ -43,6 +42,15 @@ NumPy serves many kinds of users: students new to programming or Python, educato
 - Integrating the documentation more cleanly with the growing body of on-line literature on scientific computing, data science, resources for learning Python, NumPy, and performance considerations when writing code.
 
 We assume that the technical writer who will take on this project is not yet familiar with NumPy and its community. This means time will need to be built into the project plan at the start to get familiar with it. Mentors will be able to provide walkthroughs, set up time for discussing with or interviewing different kinds of end users and content experts. We are open to listening to writers' suggestions and contributions. 
+
+
+**Mentors**: Melissa Mendonca Weber, Ralf Gommers, Matti Picus
+
+## Project idea: external tutorial content curation and adaptation
+
+A lot of good educational material about NumPy can be found in many places: blogs, websites, courses, and complete freely available online books. Many of the authors may be interested in finding a wider audience for their content, and/or contributing their content to the official NumPy documentation. Therefore finding and obtaining permission to adapt or rewrite this content could be very impactful. This project will require editorial skills as much as technical writing skills. An interest in networking and building connections with other writers and educators will also be very helpful for this project.
+
+**Mentors**: Melissa Mendonca Weber, Ralf Gommers
 
 **Relevant material** that is not yet linked above:
 
@@ -59,7 +67,5 @@ We assume that the technical writer who will take on this project is not yet fam
 - The [goodreads list](https://www.goodreads.com/shelf/show/python-scipy) of
   books on "python-scipy". Many of those books are about the "SciPy ecosystem",
   which has NumPy at its core.
-
-**Mentors**: Melissa Mendonca Weber, Ralf Gommers, Matti Picus
 
 _(Org application deadline: May 4 2020, Technical writer exploration phase May 11 - June 8, 2020)_
