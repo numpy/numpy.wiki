@@ -13,6 +13,7 @@ This is a collection of ideas for changes that would break backwards compatibili
 ## C APIs
 
 - Extend the ndarray struct in order to speed up and clean up buffer handling.
+- Delete the sigint header and related functions (technically an ABI and API break, but a loud one and nobody probably notices)
 - Removing ``NPY_CHAR`` (see https://github.com/numpy/numpy/issues/2801 and linked PRs/issues)
 - Dtype cleanup ideas (see https://github.com/numpy/numpy/issues/2899)
 - Make the `PyArray_Descr` and `PyUfunc_Object` structs opaque like we did with `PyArray_Object`, extracting `PyArray_Descr_Fields` etc - this allows us to make API changes more easily later.
