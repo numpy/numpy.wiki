@@ -13,4 +13,10 @@ See Pull Request https://github.com/numpy/numpy/pull/17553
 
 # Workaround
 
-you either deactivate the call to `_win_os_check` in `numpy/__init__.py` and live with buggy math, or switch to a 32 bit python installation.
+This is a windows issue and has to be fixed by Microsoft, however, a fix has not arrived for several weeks now.
+
+* Pinning against NumPy 1.19.3 should help (it uses a newer OpenBLAS version, but this caused other problems).
+
+* 32bit Python does not have these issues
+
+* In principle you could revert the buggy windows update or deactivate the `_win_os_check` in NumPy (if you are lucky, your code is unaffected by the bug).
