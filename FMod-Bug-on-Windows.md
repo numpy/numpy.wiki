@@ -15,7 +15,7 @@ See Pull Request https://github.com/numpy/numpy/pull/17553
 
 This is a windows issue and has to be fixed by Microsoft, however, a fix has not arrived for several weeks now.
 
-* Pinning against NumPy 1.19.3 should help (it uses a newer OpenBLAS version, but this caused other problems). This can be achieved using e.g. with `pip install numpy==1.19.3` or similar depending on your setup.
+* Pinning against NumPy 1.19.3 should help (it uses a newer OpenBLAS version, but this caused other problems). This can be achieved using e.g. with `pip install numpy==1.19.3` or similar depending on your setup.  To be clear: The only difference between NumPy 1.19.3 and 1.19.4 is the OpenBLAS version it ships.
 
 * 32bit Python does not have these issues
 
