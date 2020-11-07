@@ -1,4 +1,4 @@
-There is a Bug with `fmod` on windows, see <https://developercommunity.visualstudio.com/content/problem/1207405/fmod-after-an-update-to-windows-2004-is-causing-a.html>
+There is a Bug with `fmod` on windows, see <https://tinyurl.com/y3dm3h86>
 
 To prevent unexpected runtime behavior, opencv contains a Check for this:
 
