@@ -13,4 +13,4 @@ See Pull Request https://github.com/numpy/numpy/pull/17553
 
 # Workaround
 
-The problem does not show up on 32 Bit Python installations, so consider switching.
+you either deactivate the call to `_win_os_check` in `numpy/__init__.py` and live with buggy math, or switch to a 32 bit python installation.
