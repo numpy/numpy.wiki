@@ -20,4 +20,8 @@ This is a collection of ideas for changes that would break backwards compatibili
 - modify `NPY_SORTKIND` to allow different sorting algorithms (timsort, radixsort). THis requires a change in size of `PyArray_ArrFuncs` See https://github.com/numpy/numpy/pull/12586  https://github.com/numpy/numpy/pull/12586
 - Increase NPY_MAXARGS to more than 32, see https://github.com/numpy/numpy/issues/4398.
 - implement radixsort once sort ABI can be changed, see https://github.com/numpy/numpy/pull/12586
-- Remove promise to handle `NULL` as `Py_None` in object arrays (we do not use this, and it crashes hard, so could probably do it without a major release as well).
+- Remove promise to handle `NULL` as `Py_None` in object arrays (we do not use this, and it crashes hard, so could probably do it without a major release as well).  (Sebastian: Exception would be "uninitialized data" (i.e. cleared data). I.e. to support writing to buffers are NULL'ed, and it is easier if `DECREF` is not used unless the writer knows the buffer/data is not freshly initialized. Any function *reading* could assume that `NULL` is not possible.)
+
+## "Recompile the world release" (Break C-ABI)
+
+- The `elsize` slot in `PyArray_Descr` should be `npy_intp` or `ssize_t` and not integer.
