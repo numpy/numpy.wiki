@@ -1,5 +1,7 @@
 This is a collection of ideas for changes that would break backwards compatibility and be inappropriate for anything but a major release.  If/when we do make a major release, we can then go through this list and see what can be taken along.
 
+That does not mean that all of these ideas necessarily strictly require a major release.
+
 ## Python APIs
 
 - Make the default integer type int64 at least on python 3, no matter what long is on the system (from @seberg). (Making the default integer equal to `intp` may be the simpler option that is at least predictable/easier to reason about.)
