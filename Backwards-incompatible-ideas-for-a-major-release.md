@@ -22,8 +22,8 @@ That does not mean that all of these ideas necessarily strictly require a major 
 - modify `NPY_SORTKIND` to allow different sorting algorithms (timsort, radixsort). THis requires a change in size of `PyArray_ArrFuncs` See https://github.com/numpy/numpy/pull/12586  https://github.com/numpy/numpy/pull/12586
 - Increase NPY_MAXARGS to more than 32, see https://github.com/numpy/numpy/issues/4398.
 - implement radixsort once sort ABI can be changed, see https://github.com/numpy/numpy/pull/12586
-- Remove promise to handle `NULL` as `Py_None` in object arrays (we do not use this, and it crashes hard, so could probably do it without a major release as well).  (Sebastian: Exception would be "uninitialized data" (i.e. cleared data). I.e. to support writing to buffers are NULL'ed, and it is easier if `DECREF` is not used unless the writer knows the buffer/data is not freshly initialized. Any function *reading* could assume that `NULL` is not possible.)
+- Remove promise to handle `NULL` as `Py_None` for object arrays (we do not use this, and it crashes hard, so could probably do it without a major release as well).  The probably necessary exception is uninitialized or cleared data. To simplify buffer initialization and clearing it is easier to NULL it initially (and NULL it again upon clearing). That means writing to an object buffer/array must use `Py_XSETREF`. However, reading *from* an array/buffer would be allowed to assume `NULL` is not possible.  A buffer has to be cleared (to avoid double clearing) using `Py_XSETREF(ptr, NULL)`.
 
 ## "Recompile the world release" (Break C-ABI)
 
-- The `elsize` slot in `PyArray_Descr` should be `npy_intp` or `ssize_t` and not integer.
+- The `elsize` slot of `PyArray_Descr` should be `npy_intp` or `ssize_t` and not integer.
