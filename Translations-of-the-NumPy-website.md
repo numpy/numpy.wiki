@@ -16,7 +16,7 @@ To start translating please visit https://crwd.in/numpyorg to sign up, and pleas
 
 ## Arabic
 
-Mostafa Elhassani
+Mostafa Elhosseini
 
 
 ## Chinese
