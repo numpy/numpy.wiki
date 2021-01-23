@@ -14,16 +14,23 @@ To start translating please visit https://crwd.in/numpyorg to sign up, and pleas
 
 # NumPy translators per language
 
+## Arabic
+
+Mostafa Elhassani
+
+
 ## Chinese
-
-
-## Korean
 
 
 ## Japanese
 
 
+## Korean
+
+
 ## Portuguese
+
+Melissa Weber Mendonça (`@melissawm`)
 
 
 ## Spanish
