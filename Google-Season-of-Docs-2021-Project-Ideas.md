@@ -1,5 +1,3 @@
-# Google Season of Docs 2021 Project Ideas
-
 Welcome, and thank you for taking an interest in NumPy! On this page, we will first provide some context about NumPy and the current state of its documentation, and then describe a couple of project ideas in detail. These ideas are not the only ones possible; we'd love to talk to you if you have your own ideas about a project that you're excited about and that you think would help improve NumPy's documentation or online presence.
 Please note that Season of Docs is a program for writers with previous experience to show for the application. If you are a student, please consider Google Summer of Code instead.
 
