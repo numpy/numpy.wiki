@@ -51,7 +51,7 @@ TOTAL | | 5000.00
 
 NumPy has participated in Google Season of Docs in 2019 and 2020. Last year, we had two technical writers working with NumPy. You can see their reports [here](https://developers.google.com/season-of-docs/docs/2020/participants/project-numpy-cooperrc) and [here](https://developers.google.com/season-of-docs/docs/2020/participants/project-numpy-kubedoc). Both writers are now active participants in our Documentation Team. 
 
-The mentors for this project are both members of the NumPy Documentation Team, with experience mentoring and creating documentation, as well as around the tooling and infrastructure involved in creating the documentation for NumPy. One of the mentors was also in this role for last year's Google Season of Docs.
+The mentors for this project, Melissa Mendonça and Ross Barnowski, are both members of the NumPy Documentation Team, with experience mentoring and creating documentation, as well as around the tooling and infrastructure involved in creating the documentation for NumPy. Melissa was also in this role for last year's Google Season of Docs.
 
 The NumPy documentation and development teams drive and decide on doc changes as they are proposed. We also welcome ideas around [accessibility, usability and inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) when creating documentation for NumPy. The Documentation Team holds bi-weekly meetings to openly discuss goals and projects with the NumPy community. 
 
