@@ -24,6 +24,7 @@ Mostafa Elhosseini
 
 ## Japanese
 
+Atsushi Sakai (`@AtsushiSakai`)
 
 ## Korean
 
