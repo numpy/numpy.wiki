@@ -36,6 +36,8 @@ Melissa Weber Mendonça (`@melissawm`)
 
 ## Spanish
 
+Francisco Palm (`@map0logo`)
+
 
 
 
