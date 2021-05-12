@@ -1,4 +1,4 @@
-There is a Bug with `fmod` on windows, see <https://tinyurl.com/y3dm3h86>
+There is a Bug with `fmod` on windows, see <https://developercommunity.visualstudio.com/t/fmod-after-an-update-to-windows-2004-is-causing-a/1207405>
 
 To prevent unexpected runtime behavior, opencv contains a Check for this:
 
@@ -13,10 +13,8 @@ See Pull Request https://github.com/numpy/numpy/pull/17553
 
 # Workaround
 
-This is a windows issue and has to be fixed by Microsoft, however, a fix has not arrived for several weeks now.
+This is a windows issue and has to be fixed by Microsoft. Apparently KB4598291 of February 2, 2021 fixes this issue.
 
 * Pinning against NumPy 1.19.3 should help (it uses a newer OpenBLAS version, but this caused other problems). This can be achieved using e.g. with `pip install numpy==1.19.3` or similar depending on your setup.  To be clear: The only difference between NumPy 1.19.3 and 1.19.4 is the OpenBLAS version it ships.
-
 * 32bit Python does not have these issues
-
 * In principle you could revert the buggy windows update or deactivate the `_win_os_check` in NumPy (if you are lucky, your code is unaffected by the bug).
