@@ -1,4 +1,4 @@
-There is a crashing bug with `fmod` on windows, see <https://developercommunity.visualstudio.com/t/fmod-after-an-update-to-windows-2004-is-causing-a/1207405>
+There is a crashing bug with `fmod` on Windows 10, see <https://developercommunity.visualstudio.com/t/fmod-after-an-update-to-windows-2004-is-causing-a/1207405>
 
 To prevent unexpected runtime behavior, `opencv` contains a Check for this:
 
