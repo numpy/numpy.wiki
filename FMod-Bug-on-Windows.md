@@ -1,4 +1,4 @@
-There is a [crashing bug with `fmod` on Windows 10 2004](https://developercommunity.visualstudio.com/t/fmod-after-an-update-to-windows-2004-is-causing-a/1207405). KB4598291 of February 2, 2021 fixes this issue (you can check it yourself using the script above).
+There is a [crashing bug with `fmod` on Windows 10 2004](https://developercommunity.visualstudio.com/t/fmod-after-an-update-to-windows-2004-is-causing-a/1207405). KB4598291 of February 2021 fixes this issue.
 
 To prevent unexpected runtime behavior, `opencv` contains a Check for this:
 
@@ -12,7 +12,7 @@ except Exception:
     raise RuntimeError("The current Numpy installation (...) fails to pass a sanity check due to a bug in the windows runtime...")
 ```
 
-See Pull Request https://github.com/numpy/numpy/pull/17553.
+See Pull Request https://github.com/numpy/numpy/pull/17553. You can verify the behavior yourself using the script above too.
 
 # Workaround
 
