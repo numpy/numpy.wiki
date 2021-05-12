@@ -1,6 +1,6 @@
 There is a [crashing bug with `fmod` on Windows 10 2004](https://developercommunity.visualstudio.com/t/fmod-after-an-update-to-windows-2004-is-causing-a/1207405). KB4598291 of February 2021 fixes this issue.
 
-To prevent unexpected runtime behavior, `opencv` contains a Check for this:
+To prevent unexpected runtime behavior, `opencv` (and `numpy` 1.19.4 through 1.19.5) contains a check for this:
 
 ```py
 from numpy import arange, linalg, float64
