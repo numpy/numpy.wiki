@@ -21,6 +21,7 @@ Mostafa Elhosseini
 
 ## Chinese
 Fang ChunLin(`@Qiyu8`)
+Lin Cheng Chieh (`@blueskyson`)
 
 ## Japanese
 
