@@ -15,7 +15,8 @@ That does not mean that all of these ideas necessarily strictly require a major 
 
 ## C APIs
 
-- Extend the ndarray struct in order to speed up and clean up buffer handling.
+- ~Extend the ndarray struct in order to speed up and clean up buffer handling.~ We did this already.
+- Implement the [`bf_releasebuffer`](https://docs.python.org/3/c-api/typeobj.html#c.PyBufferProcs.bf_releasebuffer) on ndarray.  This was never done, because it breaks compatibility with the `"s"`, etc. parsing codes for the `PyArg_Parse*` API.  However, maybe this break is more acceptable now and easier with a major release.  Further, scalars have their own code paths now, so the amount affected code may be smaller.
 - Delete the sigint header and related functions (technically an ABI and API break, but a loud one and nobody probably notices)
 - Removing ``NPY_CHAR`` (see https://github.com/numpy/numpy/issues/2801 and linked PRs/issues)
 - Dtype cleanup ideas (see https://github.com/numpy/numpy/issues/2899)
