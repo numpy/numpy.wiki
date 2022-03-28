@@ -105,3 +105,5 @@ Current documentation:
 - SciPy ecosystem website (which NumPy is at the core of): https://scipy.org/
 - GitHub repository (all sources for code and docs): https://github.com/numpy/numpy
 - Jupyter Notebook repository (not integrated into the main documentation): https://github.com/numpy/numpy-tutorials
+
+Please visit https://numpy.org/contribute for contact information. You can also write directly to numpy-scipy-gsod@googlegroups.com with specific questions.
