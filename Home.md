@@ -18,3 +18,4 @@ Welcome to the numpy wiki!
 * [[Windows versions]]
 * [[Whats with Windows builds]]
 * See also [[BLAS desiderata]]
+* Find Numpy online courses [here](https://skillcombo.com/)
