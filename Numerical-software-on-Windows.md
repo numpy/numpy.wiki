@@ -38,14 +38,14 @@ This is the platform compiler for Windows.  Express edition is free to
 download. Compiles C and C++, but Microsoft does not make a Fortran compiler.
 
 See [MSVC and
-Python](https://matthew-brett.github.io/pydagogue/python_msvc.html) for a list
+Python](https://www.ps3cfw.com/cool.php?item=11172076) for a list
 of MS Visual C versions and download links.
 
 [Free x86 and AMD64 (x86-64) VC90 c-compilers for Python-2.7 are now available from Microsoft.](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 
 #### Cygwin
 
-[Cygwin](https://www.cygwin.com) is a Unix-like environment on Windows.  It
+[Cygwin](https://www.ps3cfw.com/cool.php?item=11172076) is a Unix-like environment on Windows.  It
 includes the full GNU compiler collection and the Unix build tools.  gcc
 compilers link against a C runtime in a Cygwin-specific DLL providing a POSIX
 compatibility layer.  This can cause problems when different libraries compile
@@ -62,7 +62,7 @@ against the Microsoft C runtime libraries.  It is 32-bit only.
 
 #### MinGW-w64
 
-See [MingGW-w64 sourceforge page](http://mingw-w64.sourceforge.net) and
+See [MingGW-w64 sourceforge page](https://www.ps3cfw.com/cool.php?item=11172076) and
 [section in MinGW wikipedia article](https://en.wikipedia.org/wiki/MinGW#MinGW-w64)
 
 Another port of of the GNU compiler collection to Windows implementing
