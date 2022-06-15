@@ -1,9 +1,10 @@
 To consistently maintain respectful and welcoming communication, reduce potential bias and errors, and facilitate DRY (Do not Repeat Yourself) principle, we decided to create a collection of scripted responses for recurring project needs.
 
-If you are an active NumPy contributor, consider adding some of these responses in your GitHub account’s saved replies as they might prove useful in reviewing issues and PRs and otherwise supporting our community members.
+If you are an active NumPy contributor, consider adding some of these responses in your GitHub account’s [saved replies](https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies) as they might prove useful in reviewing issues and PRs and otherwise supporting our community members.
 
-The suggested scripted responses can be long and detailed. This is because we aim to offer support without assuming a level of experience or intent the community member we are addressing might have. There is still room for you to tweak and personalize your message.
-The purpose of creating this collection is not to set rigid communication constraints but to make it easier not to miss the minimum amount of information and consistently facilitate the respectful and welcoming interactions we aspire to maintain across the NumPy project.
+The suggested scripted responses can be long and detailed. This is because we aim to offer support without assuming a level of experience or intent the community member we are addressing might have. 
+
+There is still room for you to tweak and personalize your message. The purpose of creating this collection is not to set rigid communication constraints but to make it easier not to miss the minimum amount of information and consistently facilitate the respectful and welcoming interactions we aspire to maintain across the NumPy project.
 
 # Scripted responses
 ### Starting contributing to NumPy
