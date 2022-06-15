@@ -16,7 +16,7 @@ If you run into any issues or have questions related to the task you are working
 
 ## Issues
 ### Request to assign an issue
-NumPy doesn't assign issues. Just dive right in! No permission needed.
+NumPy doesn't assign issues. Just dive right in! No permission needed. Please link to this issue in your pull request, which will cause a link to appear here and will signify to others that you are working on it.
 
 
 ## Pull Requests
