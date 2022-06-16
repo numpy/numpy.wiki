@@ -16,7 +16,7 @@ Once you decide what you’d like to focus on, I recommend first reading the [Nu
 If you run into any issues or have questions related to the task you are working on, please post your message in the comments section and tag me in it.
 
 ## Issues
-### Request to assign an issue
+### Response to a request to assign an issue
 NumPy doesn't assign issues. Just dive right in! No permission needed. Please link to this issue in your pull request, which will cause a link to appear here and will signify to others that you are working on it.
 
 
@@ -25,7 +25,7 @@ NumPy doesn't assign issues. Just dive right in! No permission needed. Please li
 Hi-five on merging your first pull request to NumPy! We hope you stick around! Your choices aren’t limited to programming – you can review pull requests, help us stay on top of new and old  issues, develop educational material, work on our website, add or improve graphic design, create marketing materials, translate website content, write grant proposals, and help with other fundraising initiatives. For more info, check out: https://numpy.org/contribute
 Also, consider joining our mailing list. This is a great way to connect with other cool people in our community and be part of important conversations that affect the development of NumPy: https://mail.python.org/mailman/listinfo/numpy-discussion
 
-### Request for rebase
+### Request to rebase
 Hi, it looks like we need to rebase your code to include changes that have since occurred in the main repository. Would you like to do this yourself, or would you like us to do this for you? I’m asking because a rebase can get a bit fiddly and not everyone likes doing it. 😉
 
 If you’d like to do it, consider reading this [blog post](https://github.blog/changelog/2022-02-03-more-ways-to-keep-your-pull-request-branch-up-to-date/) for guidance.
@@ -35,8 +35,8 @@ If at any point anything goes wrong, and you don't know what to do, just enter
 and everything will go back to the way it was in the before `$ git rebase` times.
 
 
-### Unsolicited ENH pull request
+### Response to an unsolicited ENH pull request
 
 
-### Release note
+### Request a release note
 Please add a release note. Here are the instructions on how to write one: https://github.com/numpy/numpy/blob/main/doc/release/upcoming_changes/README.rst
