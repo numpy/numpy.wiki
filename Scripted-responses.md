@@ -27,3 +27,16 @@ Also, consider joining our mailing list. This is a great way to connect with oth
 
 ### Request for rebase
 Hi, it looks like we need to rebase your code to include changes that have since occurred in the main repository. Would you like to do this yourself, or would you like us to do this for you? I’m asking because a rebase can get a bit fiddly and not everyone likes doing it. 😉
+
+If you’d like to do it, consider reading this [blog post](https://github.blog/changelog/2022-02-03-more-ways-to-keep-your-pull-request-branch-up-to-date/) for guidance.
+
+If at any point anything goes wrong, and you don't know what to do, just enter
+`$ git rebase —abort`
+and everything will go back to the way it was in the before `$ git rebase` times.
+
+
+### Unsolicited ENH pull request
+
+
+### Release note
+Please add a release note. Here are the instructions on how to write one: https://github.com/numpy/numpy/blob/main/doc/release/upcoming_changes/README.rst
