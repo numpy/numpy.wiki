@@ -38,5 +38,5 @@ and everything will go back to the way it was in the before `$ git rebase` times
 ### Response to an unsolicited ENH pull request
 
 
-### Request a release note
+### Request to add a release note
 Please add a release note. Here are the instructions on how to write one: https://github.com/numpy/numpy/blob/main/doc/release/upcoming_changes/README.rst
