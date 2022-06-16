@@ -34,9 +34,16 @@ If at any point anything goes wrong, and you don't know what to do, just enter
 `$ git rebase —abort`
 and everything will go back to the way it was in the before `$ git rebase` times.
 
-
-### Response to an unsolicited ENH pull request
-
-
 ### Request to add a release note
 Please add a release note. Here are the instructions on how to write one: https://github.com/numpy/numpy/blob/main/doc/release/upcoming_changes/README.rst
+
+### Closing an inactive PR
+I'm closing this PR due to inactivity for over 6 months. If you decide to continue working on it, feel free to reopen it.
+
+### Inquiry to work on an inactive PR
+coming soon
+
+### Response to an unsolicited ENH pull request
+coming soon
+
+
