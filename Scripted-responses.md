@@ -38,7 +38,7 @@ and everything will go back to the way it was in the before `$ git rebase` times
 Please add a release note. Here are the instructions on how to write one: https://github.com/numpy/numpy/blob/main/doc/release/upcoming_changes/README.rst
 
 ### Closing an inactive PR
-I'm closing this PR due to inactivity for over 6 months. If you decide to continue working on it, feel free to reopen it.
+I'm closing this PR due to inactivity. If you decide to continue working on it, feel free to reopen it.
 
 ### Inquiry to work on an inactive PR
 coming soon
