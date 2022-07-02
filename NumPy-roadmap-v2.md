@@ -87,6 +87,8 @@ Typing
 
 Speed improvements (document what kinds we want and don't want)
 
+No longer require `NPY_NO_DEPRECATED_API` macro
+
 ### Infrastructure (docs, CI, benchmarks, etc.)
 
 Rewrite numpy.org
