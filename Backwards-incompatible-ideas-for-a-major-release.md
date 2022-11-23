@@ -13,7 +13,8 @@ That does not mean that all of these ideas necessarily strictly require a major 
 - Make the ufunc `out` argument force a higher precision loop (maybe possible without a major version increase?). https://mail.python.org/pipermail/numpy-discussion/2019-September/080106.html
 - Some APIs (probably only the loadtxt/genfromtxt) have backcompat to default to "byte string" behaviour, it would be nice to remove that and switch the default.
 - Get rid of `long double` / `float96` / `float128` completely. This is a very cumbersome alias on macOS, Windows and Linux-aarch64. And on Linux-x86 it's 80-bit. The time spent on long doubles is not worth it.
-- `np.logical_or.reduce()`, etc. (but more specifically and less controversial maybe just `any`/`all`) should probably return booleans by default.  I.e. by default, do not try to imitate Python's logical `or` operator. 
+- `np.logical_or.reduce()`, etc. (but more specifically and less controversial maybe just `any`/`all`) should probably return booleans by default.  I.e. by default, do not try to imitate Python's logical `or` operator.
+- Clean up the namespaces, underlined exposed functions, and aliases.
 
 ## C APIs
 
