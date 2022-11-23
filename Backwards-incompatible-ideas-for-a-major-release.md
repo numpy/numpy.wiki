@@ -2,6 +2,8 @@ This is a collection of ideas for changes that would break backwards compatibili
 
 That does not mean that all of these ideas necessarily strictly require a major release.
 
+Adding your name to the change, which means you will do the work to implement it would be nice.
+
 ## Python APIs
 
 - Make the default integer type int64 at least on python 3, no matter what long is on the system (from @seberg). (Making the default integer equal to `intp` may be the simpler option that is at least predictable/easier to reason about.)
