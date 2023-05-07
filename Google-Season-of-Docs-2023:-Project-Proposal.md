@@ -80,3 +80,10 @@ Current documentation:
 - Jupyter Notebook repository (not integrated into the main documentation): https://github.com/numpy/numpy-tutorials
 
 Please visit https://numpy.org/contribute for contact information. You can also write directly to numpy-scipy-gsod@googlegroups.com with specific questions.
+
+----
+
+### Technical writer hiring update
+
+Mars (@MarsBarLee) has been successfully hired as the technical writer for this project. The announcement can be viewed here- [Google Season of Docs 2023 participation announcement](https://mail.python.org/archives/list/numpy-discussion@python.org/thread/77EJEX6VMB3GCCGTDHPDA5V7X35GIERO/). We are not accepting any other technical writer applications. 
+
