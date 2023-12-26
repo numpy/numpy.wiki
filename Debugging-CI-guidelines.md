@@ -141,6 +141,9 @@ I'm still figuring out how `act` works, so this is a work in progress.
 # the "on: push" tells act what kind of event is occurring. You could use "on: pull_request", "on: workflow_dispatch", "on: schedule" instead.
 # the --remote-name flag is the remote name that will be used to retrieve url of git repo (default "origin"). You can get the remote names by typing `git remote -v`.
 act "on: push" -W .github/workflows/linux.yml -v -j full --container-architecture linux/amd64 --remote-name numpy
+
+# you can specify the GITHUB_REPOSITORY using an env var instead of using `--remote-name`. You can change other github context values (https://docs.github.com/en/actions/learn-github-actions/contexts#github-context) in this manner. e.g. `GITHUB_SHA`, ...
+act "on: push" -W .github/workflows/linux.yml -v -j full --container-architecture=linux/amd64 --env GITHUB_REPOSITORY=numpy/numpy
 ```
 
 It's also possible to specify the GH event information using the `-e` flag. I don't know how to create the json payload yet. This json payload contains variables such as `github.repository`, etc. If those variables are necessary for the action to run then we'll have to work on understanding this event payload more completely.
