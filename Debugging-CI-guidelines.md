@@ -139,9 +139,8 @@ I'm still figuring out how `act` works, so this is a work in progress.
 # the -W flag specifies which GHA workflow you want to use
 # the -j flag specifies which job ID you want to run
 # the "on: push" tells act what kind of event is occurring. You could use "on: pull_request", "on: workflow_dispatch", "on: schedule" instead.
-act "on: push" -W .github/workflows/linux.yml -v -j full --container-architecture linux/amd64
+# the --remote-name flag is the remote name that will be used to retrieve url of git repo (default "origin"). You can get the remote names by typing `git remote -v`.
+act "on: push" -W .github/workflows/linux.yml -v -j full --container-architecture linux/amd64 --remote-name numpy
 ```
 
 It's also possible to specify the GH event information using the `-e` flag. I don't know how to create the json payload yet. This json payload contains variables such as `github.repository`, etc. If those variables are necessary for the action to run then we'll have to work on understanding this event payload more completely.
-
-Currently several of the scipy and numpy workflows are protected by `if: "github.repository == 'numpy/numpy'"` clauses which prevent the workflows running if they're not run on the main repo. In order to get the workflow to run without specifying the event json, one will have to comment out those lines. 
