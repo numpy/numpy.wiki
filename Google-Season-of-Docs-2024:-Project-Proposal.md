@@ -13,10 +13,9 @@ NumPy is a very widely used Python library in pretty much every field of science
 
 It can be difficult for contributors to know that there are many different ways to contribute to NumPy. Especially for first-time contributors, there is uncertainty about how to become a regular contributor, a reviewer, or a maintainer. Additionally, contributors may not be aware of non-code contributions like documentation fixes, triaging issues, and reviewing pull requests, among others. The NumPy community would like to make clear these various options. These conversations have been recorded and discussed in community calls but not disseminated widely, especially not to potential contributors who are not attending community meetings. This project aims to document these various pathways to being a contributor. By reducing this initial friction and exciting the reader in their future journey of open-source, this project aims to increase the number and diversity of contributions in NumPy. Long-term contributors gained through this effort would also improve the project's sustainability.
 
-With the support of the Google Season of Docs 2023, the “How to Contribute to NumPy” comics were created and well received, both within the NumPy community and beyond.
-As seen in the GSOD-NumPy 2023 case study, a hundred physical copies of the comics at a talk at PyData NYC 2023, given by the technical writer. At a high school in NYC, another hundred copies were photocopied and shared, inspiring humanities students to approach their computer science class with zeal. Across the sea in Belgium, at FOSDEM 2024, a dozen copies were eagerly scooped up.
-However, due to the large scope of the project, spanning from brainstorming with the NumPy community, gathering feedback, writing a script, writing blog posts and illustrating over 18 comic pages, the hours and budget were underestimated. Thus the project was released at a incomplete state by the end of GSOD, with 12/18 pages at a talk at PyData NYC 2023.
-We are hoping to complete the “How To Contribute to NumPy” comics. The technical writer that created the comic last year is interested in continuing the project, and would be able to finish the project sooner with GSOD’s support.
+With the support of the Google Season of Docs 2023, the “How to Contribute to NumPy” comics were created and well received, both within the NumPy community and beyond. As seen in the [GSoD-NumPy 2023 case study](https://github.com/numpy/numpy/wiki/Google-Season-of-Docs-2023:-NumPy-case-study), a hundred physical copies of the comics were handed out at a [talk at PyData NYC 2023](https://www.youtube.com/watch?v=Gv_Ea94wquM&t=40s) by the technical writer, Mars. At a high school in NYC, another hundred copies were photocopied and shared, inspiring humanities students to approach their computer science class with zeal. Across the sea in Belgium, at FOSDEM 2024, a dozen copies were eagerly scooped up.
+However, the project has a large scope, spanning from brainstorming with the NumPy community, gathering feedback, writing a script, writing blog posts and illustrating over 18 comic pages. Thus, the project was released partially by the end of GSoD 2023, with 12/18 pages at a talk at PyData NYC 2023.
+We are hoping to continue the “How To Contribute to NumPy” comics. The technical writer that created the comic last year is interested in continuing the project this year as well.
 
 ### Your project’s scope
 
@@ -62,12 +61,11 @@ TOTAL | | 3800.00
 
 ## Additional information
 
-There is a potential candidate who could fulfill this project. This candidate is Mars Lee (@MarsBarLee).
+We want the technical writer, Mars (@MarsBarLee) to work on this project.
 - She is active in the NumPy community and Open Source Design community.
 - She has written and illustrated comics about open-source contributions.
 - She has also run virtual and in-person sprints.
 - A sample of her work can be [viewed here](https://github.com/alt-text-task-force/.github/blob/main/profile/scipy-2022-comic.md).
-
 
 
 NumPy has participated in Google Season of Docs in 2019, 2020, 2021, and 2023. You can read the successful project reports here:
@@ -75,8 +73,9 @@ NumPy has participated in Google Season of Docs in 2019, 2020, 2021, and 2023. Y
 - [NumPy Documentation for Community Education (GSoD 2020)](https://developers.google.com/season-of-docs/docs/2020/participants/project-numpy-cooperrc)
 - [High level restructuring and end user focus (GSoD 2020)](https://developers.google.com/season-of-docs/docs/2020/participants/project-numpy-kubedoc)
 - [High level restructuring and end user focus (GSoD 2021)](https://github.com/numpy/numpy/wiki/Google-Season-of-Docs-2021:-NumPy-Case-Study)
+- [Contributor Journey Comics (GSoD 2023)](https://github.com/numpy/numpy/wiki/Google-Season-of-Docs-2023:-NumPy-case-study)
 
-The mentors for this project, Mukulika Pahari and Ross Barnowski, are both members of the NumPy Documentation Team, with experience mentoring and creating documentation, as well as around the tooling and infrastructure involved in creating the documentation for NumPy. Ross was also in this role for Google Season of Docs 2021 and Mukulika was the technical writer for that year's project.
+The mentor for this project, Mukulika Pahari (@Mukulikaa), is a member of the NumPy Documentation Team, with experience mentoring and creating documentation, as well as around the tooling and infrastructure involved in creating the documentation for NumPy. Mukulika was the technical writer for the Google Season of Docs 2021 project.
  
 Current documentation:
 
