@@ -15,7 +15,7 @@ It can be difficult for contributors to know that there are many different ways 
 
 With the support of the Google Season of Docs 2023, the “How to Contribute to NumPy” comics were created and well received, both within the NumPy community and beyond. As seen in the [GSoD-NumPy 2023 case study](https://github.com/numpy/numpy/wiki/Google-Season-of-Docs-2023:-NumPy-case-study), a hundred physical copies of the comics were handed out at a [talk at PyData NYC 2023](https://www.youtube.com/watch?v=Gv_Ea94wquM&t=40s) by the technical writer, Mars. At a high school in NYC, another hundred copies were photocopied and shared, inspiring humanities students to approach their computer science class with zeal. Across the sea in Belgium, at FOSDEM 2024, a dozen copies were eagerly scooped up.
 However, the project has a large scope, spanning from brainstorming with the NumPy community, gathering feedback, writing a script, writing blog posts and illustrating over 18 comic pages. Thus, the project was released partially by the end of GSoD 2023, with 12/18 pages at a talk at PyData NYC 2023.
-We are hoping to continue the “How To Contribute to NumPy” comics. The technical writer that created the comic last year is interested in continuing the project this year as well.
+We are hoping to continue the “How To Contribute to NumPy” comics. The technical writer who created the comic last year is interested in continuing the project this year as well.
 
 ### Your project’s scope
 
