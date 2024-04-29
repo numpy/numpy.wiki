@@ -1,5 +1,6 @@
 # Contributor Journey Comics - NumPy
 
+**IMPORTANT: the writer for this project has been selected - we are not looking for new proposals/applications from writers.**
 
 ## About your organization
 
