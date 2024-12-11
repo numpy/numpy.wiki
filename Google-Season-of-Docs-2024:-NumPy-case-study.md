@@ -3,10 +3,14 @@
 ## Project: Contributor Journey Comics - NumPy
 
 ### Organization Description: 
-NumPy is the universal standard for working with numerical data in Python and is at the core of the scientific Python and PyData ecosystems. It provides ndarray, a homogeneous n-dimensional array object with methods to efficiently operate on it.
+NumPy is the universal standard for working with numerical data in Python and is at the core of the scientific Python and PyData ecosystems. It provides `ndarray`, a homogeneous n-dimensional array object with methods to efficiently operate on it.
 
 Authors: 
 Mukulika Pahari (@Mukulikaa), Mars Lee (@marsbarlee)
+
+## Summary
+
+It can be difficult for contributors to know that there are many different ways to contribute to NumPy. Especially for first-time contributors, there is uncertainty about how to become a regular contributor, a reviewer, or a maintainer. Additionally, contributors may not be aware of non-code contributions like documentation fixes, triaging issues, and reviewing pull requests, among others. With the NumPy Contributor Journey Comics, we aimed to disseminate knowledge of these various contribution pathways to help lower the barrier to entry and encourage more users to participate in the community. Although we have yet to collect formal reviews on the effectiveness of these comics, conversations with new contributors in the community and other open source project maintainers have indicated that this is a welcome addition to the documentation. This particular experiment with a different medium has turned out to be successful and we encourage other communities to also explore different media depending on their audience and information needs.
 
 ## Project Description
 
@@ -33,6 +37,41 @@ With the support of the Google Season of Docs 2023, the “How to Contribute to 
 
 We re-hired Mars this year as she was the technical writer and project planner last year on this project. Mars has also been part of the NumPy community since 2021.
 
+### Timeline
+
+The timeline was consistent with the original plan. The timeline we followed:
+
+May - September 2024: Finished illustrating 6 comic pages and back cover
+October 2024: Conducted community review
+October - November 2024: Final revision and PR submitted
+
+### Deliverables
+
+#### Planned deliverables
+
+| Deliverable  | % Complete | Relevant Links |
+|---|---|---|
+| Completed contributor journey comics  | 100% | https://github.com/numpy/numpy.org/pull/795 |
+
+#### Unplanned deliverables
+
+Mars promoted the comics at various scientific Python meetings and brought a lot of visibility to the project.
+
+### Metrics
+
+The metrics we set were:
+
+* Increase in first-time attendees to the NumPy community meetings
+* Increase in first-time contributors becoming repeating contributors
+* Increase in the number of responses to issues by non-maintainers
+* Increase in the number of reviews made by non-maintainers
+* Increase in the number of people given repository rights
+
+We plan to monitor these metrics over the coming months through community engagement on Github and developer meetings and sprints. We will also add specific questions to the annual NumPy survey for better insights.
+
+## Analysis
+
+We picked up the project from where we left off at the end of the Season of Docs 2023. The technical writer had well-set goals and incorporated the lessons in budgeting we learnt from the last project. Due to good momentum, the project was relatively smooth sailing this year and was completed on time. The technical writer presented the completed comics at various conventions and sparked interesting discussions on novel methods of improving documentation. This project seemed to encourage other opensource communities to explore these methods for their own interactions with newcomers and beginner contributors. The initial anecdotal reviews indicate a successful project and we are positive the metrics we will collect over the next while will reflect this. 
 
 
 
