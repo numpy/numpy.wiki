@@ -54,6 +54,7 @@ You first need to [install podman](https://podman.io/docs/installation). Once `p
 # set up the machine
 # building scipy or numpy may require a larger amount of memory
 # if resources aren't sufficient you may get a 'Killed signal terminated program cc1plus'
+podman machine init
 podman machine set --memory 4096 --cpus 4
 podman machine start
 
