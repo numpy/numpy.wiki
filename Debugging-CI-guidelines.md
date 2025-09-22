@@ -10,7 +10,7 @@ You're much better off doing all this iteration locally, before resorting to CI 
 
 1. try running the jobs on your own fork first. This may require a bit of editing of the relevant CI config files so they run on your fork. e.g. change lines like `if: "github.repository == 'numpy/numpy'"` to `if: "github.repository == 'my_gh_username/numpy'"``.
 2. comment out the jobs that you're not working on, so they don't start running.
-3. use commit messages to skip CI entries you're not working on, e.g. `[skip cirrus][skip actions]`.
+3. use commit messages to skip CI entries you're not working on, e.g. `[skip actions]`.
 
 
 ## Direct debugging on your own OS
@@ -41,6 +41,36 @@ docker run -it --platform=linux/amd64 -v $PWD:/io quay.io/pypa/musllinux_1_1_x86
 ```
 
 If you're not on a mac you may have to omit the platform flag. I assume that you're in the root directory of the repo, the `-v` flag will then mount the repo in the `/io` directory of the container. Other relevant containers are those [used by cibuildwheel](https://cibuildwheel.readthedocs.io/en/stable/options/#linux-image). The cibuildwheel images have a variety of python versions. Basically you should be using the same type of image that the CI agent runs.
+
+Once you've started the image navigate to `/io` in the terminal, and issue the same commands that the CI configuration uses in order to debug. If things go wrong simply exit the container and restart it.
+
+### Using `podman` to debug Linux configurations
+
+`podman` can run on Linux/macOS/Win, which will allow you to debug Linux based builds on any of those OS. In particular, ARM based macs allow you to run x86_64 or aarch64 platforms (possibly others) which makes them a good OS for debugging. `podman` has less usage restrictions for large organisations
+
+You first need to [install podman](https://podman.io/docs/installation). Once `podman` is installed you should use the following instructions:
+
+```
+# set up the machine
+# building scipy or numpy may require a larger amount of memory
+# if resources aren't sufficient you may get a 'Killed signal terminated program cc1plus'
+podman machine set --memory 4096 --cpus 4
+podman machine start
+
+# now pull an image
+podman pull ubuntu:latest
+
+# start the container running
+podman run --arch aarch64 -it -v $PWD:/io docker.io/library/ubuntu
+
+# a musl x86_64 container
+podman run -it --arch x86_64 -v $PWD:/io quay.io/pypa/musllinux_1_1_x86_64
+
+# once you've finished
+podman machine stop
+```
+
+If you're not on a mac you may have to omit the arch flag. I assume that you're in the root directory of the repo, the `-v` flag will then mount the repo in the `/io` directory of the container. Other relevant containers are those [used by cibuildwheel](https://cibuildwheel.readthedocs.io/en/stable/options/#linux-image). The cibuildwheel images have a variety of python versions. Basically you should be using the same type of image that the CI agent runs.
 
 Once you've started the image navigate to `/io` in the terminal, and issue the same commands that the CI configuration uses in order to debug. If things go wrong simply exit the container and restart it.
 
